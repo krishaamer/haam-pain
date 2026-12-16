@@ -1,0 +1,4616 @@
+{
+  "snapshot": "2026-12-16",
+  "public": [
+    {
+      "name": "haam-pain",
+      "area": "Research & funding",
+      "fit": "Supporting work",
+      "archived": false,
+      "buyer": "HAAM research team",
+      "test": "For each pain episode, capture the last invoice, current workaround and budget owner. Compare an actual pilot offer with the survey prediction.",
+      "sources": [
+        "bias",
+        "synthetic",
+        "procure"
+      ]
+    },
+    {
+      "name": "Anpu-s-Feather",
+      "area": "Culture & media",
+      "fit": "Adjacent",
+      "archived": false,
+      "buyer": "Interactive story visitors",
+      "test": "Test a ticket for the complete Nile experience after the introductory scene.",
+      "sources": [
+        "immersive",
+        "games"
+      ]
+    },
+    {
+      "name": "Art-Stories",
+      "area": "Culture & media",
+      "fit": "Adjacent",
+      "archived": false,
+      "buyer": "Art and film audiences",
+      "test": "Test a ticketed artist commentary with the same paintings available freely online.",
+      "sources": [
+        "museum",
+        "art",
+        "film"
+      ]
+    },
+    {
+      "name": "Blablabeats",
+      "area": "Culture & media",
+      "fit": "Adjacent",
+      "archived": false,
+      "buyer": "People making audio clips",
+      "test": "Test a one-time clean audio export after a free conversation-driven music preview.",
+      "sources": [
+        "music",
+        "choice"
+      ]
+    },
+    {
+      "name": "doughnut_chart",
+      "area": "Climate & places",
+      "fit": "Adjacent",
+      "archived": false,
+      "buyer": "City sustainability team",
+      "test": "Offer a paid local data workshop using the chart and compare with demand for data maintenance.",
+      "sources": [
+        "open",
+        "climate"
+      ]
+    },
+    {
+      "name": "Elsa-Figueira-Website",
+      "area": "Research & funding",
+      "fit": "Adjacent",
+      "archived": false,
+      "buyer": "Campaign funder",
+      "test": "Keep information freely accessible. Test sponsor funding for translation and upkeep using a costed brief.",
+      "sources": [
+        "give",
+        "procure"
+      ]
+    },
+    {
+      "name": "mud-skates",
+      "area": "Consumer products",
+      "fit": "Adjacent",
+      "archived": false,
+      "buyer": "Multiplayer game players",
+      "test": "Test a single game unlock after a free match versus optional cosmetics with no competitive advantage.",
+      "sources": [
+        "king",
+        "iap",
+        "games"
+      ]
+    },
+    {
+      "name": "stability3000",
+      "area": "Climate & places",
+      "fit": "Adjacent",
+      "archived": false,
+      "buyer": "Environmental donors",
+      "test": "Compare contributions to a named habitat outcome with a general long-term mission appeal.",
+      "sources": [
+        "climate",
+        "give"
+      ]
+    },
+    {
+      "name": "tedx-sao-tome",
+      "area": "Culture & media",
+      "fit": "Adjacent",
+      "archived": false,
+      "buyer": "Event partner",
+      "test": "Offer underwriting for captioned archive access and track whether a partner renews after the event.",
+      "sources": [
+        "events",
+        "give"
+      ]
+    },
+    {
+      "name": "The-We-Anthology",
+      "area": "Culture & media",
+      "fit": "Adjacent",
+      "archived": false,
+      "buyer": "Wê audience",
+      "test": "Compare digital anthology access with a ticket to a narrated screening.",
+      "sources": [
+        "museum",
+        "film"
+      ]
+    },
+    {
+      "name": "under-water",
+      "area": "Climate & places",
+      "fit": "Adjacent",
+      "archived": false,
+      "buyer": "Carbon credit buyers",
+      "test": "Separate the settlement fee from the offset price. Vary one at a time with an opt-out.",
+      "sources": [
+        "climate",
+        "blockchain"
+      ]
+    },
+    {
+      "name": "green-filter-research",
+      "area": "Research & funding",
+      "fit": "Supporting work",
+      "archived": true,
+      "buyer": "Green Filter research team",
+      "test": "Preserve the thesis snapshot. Replicate the origin test in Ziran using a real purchase and a separate tool fee.",
+      "sources": [
+        "origin",
+        "tw",
+        "bias"
+      ]
+    },
+    {
+      "name": "jekyll-base",
+      "area": "Digital systems",
+      "fit": "Supporting work",
+      "archived": false,
+      "buyer": "Small publishers",
+      "test": "Offer migration of one Jekyll site with a content handover. Record whether support gets purchased.",
+      "sources": [
+        "support",
+        "adopt"
+      ]
+    },
+    {
+      "name": "langchain-ui-api",
+      "area": "Work & services",
+      "fit": "Supporting work",
+      "archived": false,
+      "buyer": "Application developer",
+      "test": "Compare a hosted API with self-operation, priced by successful request and including a spending cap.",
+      "sources": [
+        "software",
+        "ai"
+      ]
+    },
+    {
+      "name": "mintlify-docs",
+      "area": "Work & services",
+      "fit": "Supporting work",
+      "archived": false,
+      "buyer": "Developer education lead",
+      "test": "Test a fixed onboarding documentation sprint tied to completion of the first integration.",
+      "sources": [
+        "adopt",
+        "support"
+      ]
+    },
+    {
+      "name": "next-js-blog-with-comments",
+      "area": "Culture & media",
+      "fit": "Supporting work",
+      "archived": false,
+      "buyer": "Small publisher",
+      "test": "Compare paid moderation and comment management with the existing blog workflow.",
+      "sources": [
+        "media",
+        "software"
+      ]
+    },
+    {
+      "name": "next-js-e-commerce",
+      "area": "Work & services",
+      "fit": "Supporting work",
+      "archived": false,
+      "buyer": "Retail team",
+      "test": "Offer a catalogue and checkout launch with staff onboarding as an optional line item.",
+      "sources": [
+        "adopt",
+        "speed"
+      ]
+    },
+    {
+      "name": "next.js",
+      "area": "Consumer products",
+      "fit": "Supporting work",
+      "archived": false,
+      "buyer": "Frontend team",
+      "test": "Include page transitions in a site build. Test whether a buyer funds reduced-motion and device QA as part of delivery.",
+      "sources": [
+        "choice",
+        "support"
+      ]
+    },
+    {
+      "name": "paradise",
+      "area": "Work & services",
+      "fit": "Supporting work",
+      "archived": false,
+      "buyer": "Legacy site owner",
+      "test": "Show the Meteor and Next versions side by side. Ask for a fixed migration fee with visual acceptance checks.",
+      "sources": [
+        "adopt",
+        "procure"
+      ]
+    },
+    {
+      "name": "quarto-broken-citations-reproducible",
+      "area": "Digital systems",
+      "fit": "Supporting work",
+      "archived": false,
+      "buyer": "Academic publishing team",
+      "test": "Use the reproducible bug as evidence of support work. Check whether the team pays for a manuscript build review.",
+      "sources": [
+        "support",
+        "oss"
+      ]
+    },
+    {
+      "name": "register.wcd",
+      "area": "Climate & places",
+      "fit": "Supporting work",
+      "archived": false,
+      "buyer": "Cleanup campaign lead",
+      "test": "Quote onboarding support per participating country. Keep volunteer signup free.",
+      "sources": [
+        "litter",
+        "give"
+      ]
+    },
+    {
+      "name": "replit-test",
+      "area": "Digital systems",
+      "fit": "Supporting work",
+      "archived": false,
+      "buyer": "Internal developer",
+      "test": "Use as a development baseline. Only investigate paid support if another project depends on it.",
+      "sources": [
+        "support",
+        "bias"
+      ]
+    },
+    {
+      "name": "TEDxSaoTome",
+      "area": "Culture & media",
+      "fit": "Supporting work",
+      "archived": true,
+      "buyer": "Event organiser",
+      "test": "Use the consolidated TEDx project to compare an event guide with a sponsored archive. Avoid maintaining a second app.",
+      "sources": [
+        "events",
+        "support"
+      ]
+    },
+    {
+      "name": "YouTubeVideoPlayer",
+      "area": "Digital systems",
+      "fit": "Supporting work",
+      "archived": false,
+      "buyer": "Video app teams",
+      "test": "Bundle player migration with testing on current devices. Ask for a paid compatibility check.",
+      "sources": [
+        "support",
+        "film"
+      ]
+    },
+    {
+      "name": "agwata-republic",
+      "area": "Culture & media",
+      "fit": "Verify scope",
+      "archived": false,
+      "buyer": "Publisher",
+      "test": "Confirm the publication’s audience. Offer a costed editorial launch with one issue and a handover.",
+      "sources": [
+        "media",
+        "procure"
+      ]
+    },
+    {
+      "name": "autopass-dapp",
+      "area": "Digital systems",
+      "fit": "Verify scope",
+      "archived": false,
+      "buyer": "Potential pass operator",
+      "test": "Confirm the DAO use case. Separate transaction fees from the price of pass administration.",
+      "sources": [
+        "payments",
+        "blockchain"
+      ]
+    },
+    {
+      "name": "carbonless",
+      "area": "Climate & places",
+      "fit": "Verify scope",
+      "archived": false,
+      "buyer": "Sustainability programme lead",
+      "test": "Verify the service. Test a sponsor-funded comparison page against a voluntary contribution.",
+      "sources": [
+        "climate",
+        "origin"
+      ]
+    },
+    {
+      "name": "i-am-here",
+      "area": "Digital systems",
+      "fit": "Verify scope",
+      "archived": false,
+      "buyer": "Possible credential issuer",
+      "test": "Identify what is signed, then compare payment for one verified action with a recurring service.",
+      "sources": [
+        "identity",
+        "blockchain"
+      ]
+    },
+    {
+      "name": "nod",
+      "area": "Work & services",
+      "fit": "Verify scope",
+      "archived": false,
+      "buyer": "Workflow owner",
+      "test": "Identify whose acceptance process this serves. Compare a paid handoff improvement with keeping the current steps.",
+      "sources": [
+        "procure",
+        "software"
+      ]
+    },
+    {
+      "name": "Pushkin",
+      "area": "Research & funding",
+      "fit": "Verify scope",
+      "archived": false,
+      "buyer": "Unidentified buyer",
+      "test": "Establish what Pushkin does and who uses it. Document a recent alternative purchase before asking about price.",
+      "sources": [
+        "bias",
+        "procure"
+      ]
+    },
+    {
+      "name": "realy-bento",
+      "area": "Work & services",
+      "fit": "Verify scope",
+      "archived": false,
+      "buyer": "Unconfirmed product team",
+      "test": "Establish how the Bento variant relates to the PWA. Obtain one budget decision for the shared product.",
+      "sources": [
+        "software",
+        "bias"
+      ]
+    },
+    {
+      "name": "TomeApp",
+      "area": "Culture & media",
+      "fit": "Verify scope",
+      "archived": false,
+      "buyer": "Cultural visitors",
+      "test": "Confirm the Tomé app’s purpose before testing a paid, offline island guide against free place listings.",
+      "sources": [
+        "tourism",
+        "museum"
+      ]
+    },
+    {
+      "name": "tutorial",
+      "area": "Health & learning",
+      "fit": "Verify scope",
+      "archived": false,
+      "buyer": "Unidentified learners",
+      "test": "Confirm the topic and whether anyone completes the tutorial before pricing a guided workshop.",
+      "sources": [
+        "learning",
+        "bias"
+      ]
+    },
+    {
+      "name": "vercel-next-js-lucgkv",
+      "area": "Research & funding",
+      "fit": "Verify scope",
+      "archived": false,
+      "buyer": "Unidentified developer",
+      "test": "Verify whether this starter has a real dependent project before assigning a support offer.",
+      "sources": [
+        "bias",
+        "support"
+      ]
+    },
+    {
+      "name": "yellowbluebus",
+      "area": "Work & services",
+      "fit": "Verify scope",
+      "archived": false,
+      "buyer": "Site owner",
+      "test": "Identify the live service behind the site and price one concrete maintenance task against doing it in-house.",
+      "sources": [
+        "procure",
+        "adopt"
+      ]
+    },
+    {
+      "name": "30daysMapChallenge_2023",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Location data users",
+      "test": "Offer paid data cleaning or location integration with free access to the underlying open data.",
+      "sources": [
+        "open",
+        "travel"
+      ]
+    },
+    {
+      "name": "3d-model-anything",
+      "area": "Culture & media",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Spatial design teams",
+      "test": "Compare a paid one-scene prototype with a static walkthrough. Ask for a deposit after the demo.",
+      "sources": [
+        "immersive",
+        "procure"
+      ]
+    },
+    {
+      "name": "acf-pages-by-template",
+      "area": "Work & services",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "WordPress site owners",
+      "test": "Test a fixed-fee migration and editorial handover on one section of a live site.",
+      "sources": [
+        "adopt",
+        "support"
+      ]
+    },
+    {
+      "name": "AgentGPT",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Automation buyers",
+      "test": "Test a supervised workflow with explicit approvals. Ask for a paid trial after demonstrating time saved.",
+      "sources": [
+        "agent",
+        "ai"
+      ]
+    },
+    {
+      "name": "agentic-commerce-protocol",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Commerce platforms",
+      "test": "Offer a paid sandbox demonstration of approval policies on transactions. Distinguish integration fees from shopper demand.",
+      "sources": [
+        "agent",
+        "shop",
+        "leak"
+      ]
+    },
+    {
+      "name": "agents",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Automation buyers",
+      "test": "Test a supervised workflow with explicit approvals. Ask for a paid trial after demonstrating time saved.",
+      "sources": [
+        "agent",
+        "ai"
+      ]
+    },
+    {
+      "name": "AHKBendableView",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "iOS teams",
+      "test": "Offer maintenance across current devices as part of a UI package. Ask which component blocks a release.",
+      "sources": [
+        "support",
+        "choice"
+      ]
+    },
+    {
+      "name": "ai",
+      "area": "Work & services",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "AI application teams",
+      "test": "Offer a fixed-price integration test with usage costs visible. Measure team approval separately from personal tool spending.",
+      "sources": [
+        "dev",
+        "support",
+        "software"
+      ]
+    },
+    {
+      "name": "ai-art-calligraphy",
+      "area": "Culture & media",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Creative professionals",
+      "test": "Test a one-time paid export with an editing record. Track purchases separately from image generation.",
+      "sources": [
+        "art",
+        "choice"
+      ]
+    },
+    {
+      "name": "ai-chatbot",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "AI assistant users",
+      "test": "Compare paying for one completed task with a capped monthly plan. Record both refusal and renewal.",
+      "sources": [
+        "ai",
+        "agent",
+        "choice"
+      ]
+    },
+    {
+      "name": "ai-getting-started",
+      "area": "Health & learning",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Developer training leads",
+      "test": "Compare a paid guided integration workshop with self-study using freely available references.",
+      "sources": [
+        "learning",
+        "adopt"
+      ]
+    },
+    {
+      "name": "amplify",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Frontend teams",
+      "test": "Test a funded browser compatibility and performance review on an existing user flow.",
+      "sources": [
+        "support",
+        "speed"
+      ]
+    },
+    {
+      "name": "app-playground",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Web engineering managers",
+      "test": "Quote an upgrade with route and offline regression checks for the host application.",
+      "sources": [
+        "support",
+        "adopt"
+      ]
+    },
+    {
+      "name": "atestamint-fe",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Identity product team",
+      "test": "Compare a supported consent or identity integration with self-maintenance. Verify the authentication use case first.",
+      "sources": [
+        "identity",
+        "privacy"
+      ]
+    },
+    {
+      "name": "Auto-GPT",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Automation buyers",
+      "test": "Test a supervised workflow with explicit approvals. Ask for a paid trial after demonstrating time saved.",
+      "sources": [
+        "agent",
+        "ai"
+      ]
+    },
+    {
+      "name": "awesome-generative-ai",
+      "area": "Health & learning",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Developer training leads",
+      "test": "Compare a paid guided integration workshop with self-study using freely available references.",
+      "sources": [
+        "learning",
+        "adopt"
+      ]
+    },
+    {
+      "name": "awesome-nextjs",
+      "area": "Health & learning",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Developer training leads",
+      "test": "Compare a paid guided integration workshop with self-study using freely available references.",
+      "sources": [
+        "learning",
+        "adopt"
+      ]
+    },
+    {
+      "name": "AwesomeChat",
+      "area": "Consumer products",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Community operators",
+      "test": "Test a paid private group workspace with a defined moderation service. Separate organiser fees from member WTP.",
+      "sources": [
+        "social",
+        "privacy"
+      ]
+    },
+    {
+      "name": "babyagi",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Automation buyers",
+      "test": "Test a supervised workflow with explicit approvals. Ask for a paid trial after demonstrating time saved.",
+      "sources": [
+        "agent",
+        "ai"
+      ]
+    },
+    {
+      "name": "bananabets",
+      "area": "Consumer products",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Game or simulation teams",
+      "test": "Confirm the genre. Test an optional content pack in a free non-wagering demo with no paid competitive advantage.",
+      "sources": [
+        "king",
+        "iap",
+        "games"
+      ]
+    },
+    {
+      "name": "BeaconReceiver",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Venue operators",
+      "test": "Test a consent-based proximity pilot with a defined venue outcome. Ask the venue about installation cost and data retention.",
+      "sources": [
+        "privacy",
+        "procure"
+      ]
+    },
+    {
+      "name": "BeaconSender",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Venue operators",
+      "test": "Test a consent-based proximity pilot with a defined venue outcome. Ask the venue about installation cost and data retention.",
+      "sources": [
+        "privacy",
+        "procure"
+      ]
+    },
+    {
+      "name": "BentoChain",
+      "area": "Work & services",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "AI application teams",
+      "test": "Offer a fixed-price integration test with usage costs visible. Measure team approval separately from personal tool spending.",
+      "sources": [
+        "dev",
+        "support",
+        "software"
+      ]
+    },
+    {
+      "name": "bgeo-data",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Location data users",
+      "test": "Offer paid data cleaning or location integration with free access to the underlying open data.",
+      "sources": [
+        "open",
+        "travel"
+      ]
+    },
+    {
+      "name": "biconomy-on-chain-social",
+      "area": "Consumer products",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Community operators",
+      "test": "Test a paid private group workspace with a defined moderation service. Separate organiser fees from member WTP.",
+      "sources": [
+        "social",
+        "privacy"
+      ]
+    },
+    {
+      "name": "body-class",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Frontend teams",
+      "test": "Test a funded browser compatibility and performance review on an existing user flow.",
+      "sources": [
+        "support",
+        "speed"
+      ]
+    },
+    {
+      "name": "BriefGPT",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Research and knowledge teams",
+      "test": "Demonstrate a cited answer from an approved dataset. Seek payment for one verified batch against manual review.",
+      "sources": [
+        "agent",
+        "software"
+      ]
+    },
+    {
+      "name": "briOS",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Unconfirmed project owner",
+      "test": "Confirm current dependencies and license before considering paid support. No product market inferred.",
+      "sources": [
+        "support",
+        "bias"
+      ]
+    },
+    {
+      "name": "browser-extension",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Wallet and protocol teams",
+      "test": "Check whether the team will fund transaction integration, with network costs quoted separately.",
+      "sources": [
+        "blockchain",
+        "payments"
+      ]
+    },
+    {
+      "name": "buildspace-os",
+      "area": "Work & services",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Career or grant programme teams",
+      "test": "Test a funded matching or application review with defined eligibility criteria. Measure who pays for review.",
+      "sources": [
+        "career",
+        "procure"
+      ]
+    },
+    {
+      "name": "CaptionHoverEffects",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Frontend teams",
+      "test": "Test a funded browser compatibility and performance review on an existing user flow.",
+      "sources": [
+        "support",
+        "speed"
+      ]
+    },
+    {
+      "name": "career-ops",
+      "area": "Work & services",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Career or grant programme teams",
+      "test": "Test a funded matching or application review with defined eligibility criteria. Measure who pays for review.",
+      "sources": [
+        "career",
+        "procure"
+      ]
+    },
+    {
+      "name": "CGParallaxCollectionView",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "iOS teams",
+      "test": "Offer maintenance across current devices as part of a UI package. Ask which component blocks a release.",
+      "sources": [
+        "support",
+        "choice"
+      ]
+    },
+    {
+      "name": "chat-langchain",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "AI assistant users",
+      "test": "Compare paying for one completed task with a capped monthly plan. Record both refusal and renewal.",
+      "sources": [
+        "ai",
+        "agent",
+        "choice"
+      ]
+    },
+    {
+      "name": "chat-your-data",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Research and knowledge teams",
+      "test": "Demonstrate a cited answer from an approved dataset. Seek payment for one verified batch against manual review.",
+      "sources": [
+        "agent",
+        "software"
+      ]
+    },
+    {
+      "name": "chatbot",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "AI assistant users",
+      "test": "Compare paying for one completed task with a capped monthly plan. Record both refusal and renewal.",
+      "sources": [
+        "ai",
+        "agent",
+        "choice"
+      ]
+    },
+    {
+      "name": "chatgpt-github-app",
+      "area": "Work & services",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Software leads",
+      "test": "Compare a paid developer workflow review with a self-serve tool subscription. Measure accepted changes per paid seat.",
+      "sources": [
+        "dev",
+        "agent"
+      ]
+    },
+    {
+      "name": "chatgpt-mac",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "AI assistant users",
+      "test": "Compare paying for one completed task with a capped monthly plan. Record both refusal and renewal.",
+      "sources": [
+        "ai",
+        "agent",
+        "choice"
+      ]
+    },
+    {
+      "name": "Chats",
+      "area": "Consumer products",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Community operators",
+      "test": "Test a paid private group workspace with a defined moderation service. Separate organiser fees from member WTP.",
+      "sources": [
+        "social",
+        "privacy"
+      ]
+    },
+    {
+      "name": "chrome-ai",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "AI assistant users",
+      "test": "Compare paying for one completed task with a capped monthly plan. Record both refusal and renewal.",
+      "sources": [
+        "ai",
+        "agent",
+        "choice"
+      ]
+    },
+    {
+      "name": "Chrome-GPT",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Automation buyers",
+      "test": "Test a supervised workflow with explicit approvals. Ask for a paid trial after demonstrating time saved.",
+      "sources": [
+        "agent",
+        "ai"
+      ]
+    },
+    {
+      "name": "Circular-Navigation-with-CSS-transforms-Codrops",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Frontend teams",
+      "test": "Test a funded browser compatibility and performance review on an existing user flow.",
+      "sources": [
+        "support",
+        "speed"
+      ]
+    },
+    {
+      "name": "coding-interview-university",
+      "area": "Health & learning",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Learners",
+      "test": "Compare paid feedback on one exercise with open study materials.",
+      "sources": [
+        "learning",
+        "career"
+      ]
+    },
+    {
+      "name": "communitynotes",
+      "area": "Consumer products",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Editorial teams",
+      "test": "Test a paid, reviewed publishing workflow. Count publisher payments separately from reader activity.",
+      "sources": [
+        "social",
+        "media"
+      ]
+    },
+    {
+      "name": "cookie-handler-next.js",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Identity product team",
+      "test": "Compare a supported consent or identity integration with self-maintenance. Verify the authentication use case first.",
+      "sources": [
+        "identity",
+        "privacy"
+      ]
+    },
+    {
+      "name": "couchpress",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Editors and publishers",
+      "test": "Test paid content migration and template upkeep with a publisher already using this stack.",
+      "sources": [
+        "support",
+        "media"
+      ]
+    },
+    {
+      "name": "CountryGeoJSONCollection",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Location data users",
+      "test": "Offer paid data cleaning or location integration with free access to the underlying open data.",
+      "sources": [
+        "open",
+        "travel"
+      ]
+    },
+    {
+      "name": "countryjs",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Location data users",
+      "test": "Offer paid data cleaning or location integration with free access to the underlying open data.",
+      "sources": [
+        "open",
+        "travel"
+      ]
+    },
+    {
+      "name": "create-near-app",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Wallet and protocol teams",
+      "test": "Check whether the team will fund transaction integration, with network costs quoted separately.",
+      "sources": [
+        "blockchain",
+        "payments"
+      ]
+    },
+    {
+      "name": "CRGradientNavigationBar",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "iOS teams",
+      "test": "Offer maintenance across current devices as part of a UI package. Ask which component blocks a release.",
+      "sources": [
+        "support",
+        "choice"
+      ]
+    },
+    {
+      "name": "crisp-ghost-theme",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Editors and publishers",
+      "test": "Test paid content migration and template upkeep with a publisher already using this stack.",
+      "sources": [
+        "support",
+        "media"
+      ]
+    },
+    {
+      "name": "cross-chain-monitoring",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Wallet and protocol teams",
+      "test": "Check whether the team will fund transaction integration, with network costs quoted separately.",
+      "sources": [
+        "blockchain",
+        "payments"
+      ]
+    },
+    {
+      "name": "CRPixellatedView",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "iOS teams",
+      "test": "Offer maintenance across current devices as part of a UI package. Ask which component blocks a release.",
+      "sources": [
+        "support",
+        "choice"
+      ]
+    },
+    {
+      "name": "cv",
+      "area": "Work & services",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Career or grant programme teams",
+      "test": "Test a funded matching or application review with defined eligibility criteria. Measure who pays for review.",
+      "sources": [
+        "career",
+        "procure"
+      ]
+    },
+    {
+      "name": "cx-analytics",
+      "area": "Work & services",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Platform operators",
+      "test": "Pitch one paid integration and separate the cost of operating it from the optional managed service.",
+      "sources": [
+        "software",
+        "adopt"
+      ]
+    },
+    {
+      "name": "datascience_marketing",
+      "area": "Research & funding",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Research leads",
+      "test": "Benchmark a pricing forecast against observed decisions before selling an analysis engagement.",
+      "sources": [
+        "synthetic",
+        "bias"
+      ]
+    },
+    {
+      "name": "DDMenuController",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "iOS teams",
+      "test": "Offer maintenance across current devices as part of a UI package. Ask which component blocks a release.",
+      "sources": [
+        "support",
+        "choice"
+      ]
+    },
+    {
+      "name": "DeckRocket",
+      "area": "Consumer products",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Presenters",
+      "test": "Test a paid device-control bundle after a trial presentation.",
+      "sources": [
+        "choice",
+        "software"
+      ]
+    },
+    {
+      "name": "degree-guru",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Research and knowledge teams",
+      "test": "Demonstrate a cited answer from an approved dataset. Seek payment for one verified batch against manual review.",
+      "sources": [
+        "agent",
+        "software"
+      ]
+    },
+    {
+      "name": "DeltaV",
+      "area": "Work & services",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Platform operators",
+      "test": "Pitch one paid integration and separate the cost of operating it from the optional managed service.",
+      "sources": [
+        "software",
+        "adopt"
+      ]
+    },
+    {
+      "name": "developer",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Unconfirmed project owner",
+      "test": "Confirm current dependencies and license before considering paid support. No product market inferred.",
+      "sources": [
+        "support",
+        "bias"
+      ]
+    },
+    {
+      "name": "DocMind",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Research and knowledge teams",
+      "test": "Demonstrate a cited answer from an approved dataset. Seek payment for one verified batch against manual review.",
+      "sources": [
+        "agent",
+        "software"
+      ]
+    },
+    {
+      "name": "docs",
+      "area": "Health & learning",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Developer training leads",
+      "test": "Compare a paid guided integration workshop with self-study using freely available references.",
+      "sources": [
+        "learning",
+        "adopt"
+      ]
+    },
+    {
+      "name": "doughnut_economy_chart",
+      "area": "Climate & places",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Climate reporting teams",
+      "test": "Ask a sponsor to fund a verified emissions report. Keep payment for reporting separate from offset purchases.",
+      "sources": [
+        "climate",
+        "open"
+      ]
+    },
+    {
+      "name": "downshift",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Frontend teams",
+      "test": "Test a funded browser compatibility and performance review on an existing user flow.",
+      "sources": [
+        "support",
+        "speed"
+      ]
+    },
+    {
+      "name": "drip-me-out",
+      "area": "Culture & media",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Creative professionals",
+      "test": "Test a one-time paid export with an editing record. Track purchases separately from image generation.",
+      "sources": [
+        "art",
+        "choice"
+      ]
+    },
+    {
+      "name": "eliza",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Automation buyers",
+      "test": "Test a supervised workflow with explicit approvals. Ask for a paid trial after demonstrating time saved.",
+      "sources": [
+        "agent",
+        "ai"
+      ]
+    },
+    {
+      "name": "ethereum-react-native-boilerplate",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Wallet and protocol teams",
+      "test": "Check whether the team will fund transaction integration, with network costs quoted separately.",
+      "sources": [
+        "blockchain",
+        "payments"
+      ]
+    },
+    {
+      "name": "expo-apple-targets",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Engineering managers",
+      "test": "Check which production service still depends on this component. Compare a funded compatibility update with replacement.",
+      "sources": [
+        "support",
+        "oss"
+      ]
+    },
+    {
+      "name": "faceID_beta",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Identity product team",
+      "test": "Compare a supported consent or identity integration with self-maintenance. Verify the authentication use case first.",
+      "sources": [
+        "identity",
+        "privacy"
+      ]
+    },
+    {
+      "name": "fastapi-async-langchain",
+      "area": "Work & services",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "AI application teams",
+      "test": "Offer a fixed-price integration test with usage costs visible. Measure team approval separately from personal tool spending.",
+      "sources": [
+        "dev",
+        "support",
+        "software"
+      ]
+    },
+    {
+      "name": "faust-intl",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Multilingual site owners",
+      "test": "Offer paid setup for one new locale. Measure completed tasks alongside the owner’s renewal decision.",
+      "sources": [
+        "translate",
+        "adopt"
+      ]
+    },
+    {
+      "name": "flow-router-breadcrumb",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Web engineering managers",
+      "test": "Quote an upgrade with route and offline regression checks for the host application.",
+      "sources": [
+        "support",
+        "adopt"
+      ]
+    },
+    {
+      "name": "forum-contracts",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Wallet and protocol teams",
+      "test": "Check whether the team will fund transaction integration, with network costs quoted separately.",
+      "sources": [
+        "blockchain",
+        "payments"
+      ]
+    },
+    {
+      "name": "freekick",
+      "area": "Consumer products",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Game or simulation teams",
+      "test": "Confirm the genre. Test an optional content pack in a free non-wagering demo with no paid competitive advantage.",
+      "sources": [
+        "king",
+        "iap",
+        "games"
+      ]
+    },
+    {
+      "name": "fullstack-polygon-id-vc-gated-dapp",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Identity product team",
+      "test": "Compare a supported consent or identity integration with self-maintenance. Verify the authentication use case first.",
+      "sources": [
+        "identity",
+        "privacy"
+      ]
+    },
+    {
+      "name": "geobatch",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Location data users",
+      "test": "Offer paid data cleaning or location integration with free access to the underlying open data.",
+      "sources": [
+        "open",
+        "travel"
+      ]
+    },
+    {
+      "name": "get-beam",
+      "area": "Work & services",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Platform operators",
+      "test": "Pitch one paid integration and separate the cost of operating it from the optional managed service.",
+      "sources": [
+        "software",
+        "adopt"
+      ]
+    },
+    {
+      "name": "GoogleWearAlert",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "iOS teams",
+      "test": "Offer maintenance across current devices as part of a UI package. Ask which component blocks a release.",
+      "sources": [
+        "support",
+        "choice"
+      ]
+    },
+    {
+      "name": "gpt-engineer",
+      "area": "Work & services",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Software leads",
+      "test": "Compare a paid developer workflow review with a self-serve tool subscription. Measure accepted changes per paid seat.",
+      "sources": [
+        "dev",
+        "agent"
+      ]
+    },
+    {
+      "name": "gpt-prompt-engineer",
+      "area": "Work & services",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Software leads",
+      "test": "Compare a paid developer workflow review with a self-serve tool subscription. Measure accepted changes per paid seat.",
+      "sources": [
+        "dev",
+        "agent"
+      ]
+    },
+    {
+      "name": "gpt-researcher",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Research and knowledge teams",
+      "test": "Demonstrate a cited answer from an approved dataset. Seek payment for one verified batch against manual review.",
+      "sources": [
+        "agent",
+        "software"
+      ]
+    },
+    {
+      "name": "GPTeam",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Automation buyers",
+      "test": "Test a supervised workflow with explicit approvals. Ask for a paid trial after demonstrating time saved.",
+      "sources": [
+        "agent",
+        "ai"
+      ]
+    },
+    {
+      "name": "gptfile",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Research and knowledge teams",
+      "test": "Demonstrate a cited answer from an approved dataset. Seek payment for one verified batch against manual review.",
+      "sources": [
+        "agent",
+        "software"
+      ]
+    },
+    {
+      "name": "gradio-tools",
+      "area": "Work & services",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "AI application teams",
+      "test": "Offer a fixed-price integration test with usage costs visible. Measure team approval separately from personal tool spending.",
+      "sources": [
+        "dev",
+        "support",
+        "software"
+      ]
+    },
+    {
+      "name": "Grants-Program",
+      "area": "Work & services",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Career or grant programme teams",
+      "test": "Test a funded matching or application review with defined eligibility criteria. Measure who pays for review.",
+      "sources": [
+        "career",
+        "procure"
+      ]
+    },
+    {
+      "name": "greenframe-cli",
+      "area": "Climate & places",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Climate reporting teams",
+      "test": "Ask a sponsor to fund a verified emissions report. Keep payment for reporting separate from offset purchases.",
+      "sources": [
+        "climate",
+        "open"
+      ]
+    },
+    {
+      "name": "guided-diffusion-keras",
+      "area": "Culture & media",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Creative professionals",
+      "test": "Test a one-time paid export with an editing record. Track purchases separately from image generation.",
+      "sources": [
+        "art",
+        "choice"
+      ]
+    },
+    {
+      "name": "Guido",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Unconfirmed project owner",
+      "test": "Confirm current dependencies and license before considering paid support. No product market inferred.",
+      "sources": [
+        "support",
+        "bias"
+      ]
+    },
+    {
+      "name": "gutenberg",
+      "area": "Work & services",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "WordPress site owners",
+      "test": "Test a fixed-fee migration and editorial handover on one section of a live site.",
+      "sources": [
+        "adopt",
+        "support"
+      ]
+    },
+    {
+      "name": "hamburger-button",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "iOS teams",
+      "test": "Offer maintenance across current devices as part of a UI package. Ask which component blocks a release.",
+      "sources": [
+        "support",
+        "choice"
+      ]
+    },
+    {
+      "name": "HamburgerButton",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "iOS teams",
+      "test": "Offer maintenance across current devices as part of a UI package. Ask which component blocks a release.",
+      "sources": [
+        "support",
+        "choice"
+      ]
+    },
+    {
+      "name": "Hanseek-frontend",
+      "area": "Consumer products",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Restaurant operators",
+      "test": "Verify the dining use case. Compare a restaurant-funded discovery trial with a diner-paid booking option.",
+      "sources": [
+        "food",
+        "recommend"
+      ]
+    },
+    {
+      "name": "headless-framework",
+      "area": "Work & services",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "WordPress site owners",
+      "test": "Test a fixed-fee migration and editorial handover on one section of a live site.",
+      "sources": [
+        "adopt",
+        "support"
+      ]
+    },
+    {
+      "name": "headnext",
+      "area": "Work & services",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "WordPress site owners",
+      "test": "Test a fixed-fee migration and editorial handover on one section of a live site.",
+      "sources": [
+        "adopt",
+        "support"
+      ]
+    },
+    {
+      "name": "headstart",
+      "area": "Culture & media",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Independent creators",
+      "test": "Ask creators about a fixed setup fee and keep transaction charges separate from audience memberships.",
+      "sources": [
+        "creator",
+        "media",
+        "blockchain"
+      ]
+    },
+    {
+      "name": "hello-llama",
+      "area": "Work & services",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "AI application teams",
+      "test": "Offer a fixed-price integration test with usage costs visible. Measure team approval separately from personal tool spending.",
+      "sources": [
+        "dev",
+        "support",
+        "software"
+      ]
+    },
+    {
+      "name": "hoverchain",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Wallet and protocol teams",
+      "test": "Check whether the team will fund transaction integration, with network costs quoted separately.",
+      "sources": [
+        "blockchain",
+        "payments"
+      ]
+    },
+    {
+      "name": "how-is-this-not-illegal",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Unconfirmed project owner",
+      "test": "Confirm current dependencies and license before considering paid support. No product market inferred.",
+      "sources": [
+        "support",
+        "bias"
+      ]
+    },
+    {
+      "name": "howbrowserswork",
+      "area": "Health & learning",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Developer training leads",
+      "test": "Compare a paid guided integration workshop with self-study using freely available references.",
+      "sources": [
+        "learning",
+        "adopt"
+      ]
+    },
+    {
+      "name": "http-streaming-request",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Engineering managers",
+      "test": "Check which production service still depends on this component. Compare a funded compatibility update with replacement.",
+      "sources": [
+        "support",
+        "oss"
+      ]
+    },
+    {
+      "name": "hunter-z-hunter",
+      "area": "Consumer products",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Game or simulation teams",
+      "test": "Confirm the genre. Test an optional content pack in a free non-wagering demo with no paid competitive advantage.",
+      "sources": [
+        "king",
+        "iap",
+        "games"
+      ]
+    },
+    {
+      "name": "iBeacon",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Venue operators",
+      "test": "Test a consent-based proximity pilot with a defined venue outcome. Ask the venue about installation cost and data retention.",
+      "sources": [
+        "privacy",
+        "procure"
+      ]
+    },
+    {
+      "name": "impact",
+      "area": "Climate & places",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Climate reporting teams",
+      "test": "Ask a sponsor to fund a verified emissions report. Keep payment for reporting separate from offset purchases.",
+      "sources": [
+        "climate",
+        "open"
+      ]
+    },
+    {
+      "name": "intense-images",
+      "area": "Culture & media",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Photo product teams",
+      "test": "Compare paid gallery setup and image-handling support with the existing upload workflow.",
+      "sources": [
+        "photo",
+        "support"
+      ]
+    },
+    {
+      "name": "KIF",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Engineering managers",
+      "test": "Check which production service still depends on this component. Compare a funded compatibility update with replacement.",
+      "sources": [
+        "support",
+        "oss"
+      ]
+    },
+    {
+      "name": "langchain-13-min",
+      "area": "Health & learning",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Developer training leads",
+      "test": "Compare a paid guided integration workshop with self-study using freely available references.",
+      "sources": [
+        "learning",
+        "adopt"
+      ]
+    },
+    {
+      "name": "langchain-hub",
+      "area": "Work & services",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "AI application teams",
+      "test": "Offer a fixed-price integration test with usage costs visible. Measure team approval separately from personal tool spending.",
+      "sources": [
+        "dev",
+        "support",
+        "software"
+      ]
+    },
+    {
+      "name": "langchain-tutorials",
+      "area": "Health & learning",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Developer training leads",
+      "test": "Compare a paid guided integration workshop with self-study using freely available references.",
+      "sources": [
+        "learning",
+        "adopt"
+      ]
+    },
+    {
+      "name": "langchain-ui",
+      "area": "Work & services",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "AI application teams",
+      "test": "Offer a fixed-price integration test with usage costs visible. Measure team approval separately from personal tool spending.",
+      "sources": [
+        "dev",
+        "support",
+        "software"
+      ]
+    },
+    {
+      "name": "learn-swift",
+      "area": "Health & learning",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Learners",
+      "test": "Compare paid feedback on one exercise with open study materials.",
+      "sources": [
+        "learning",
+        "career"
+      ]
+    },
+    {
+      "name": "lenster",
+      "area": "Consumer products",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Community operators",
+      "test": "Test a paid private group workspace with a defined moderation service. Separate organiser fees from member WTP.",
+      "sources": [
+        "social",
+        "privacy"
+      ]
+    },
+    {
+      "name": "llama-recipes",
+      "area": "Health & learning",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Developer training leads",
+      "test": "Compare a paid guided integration workshop with self-study using freely available references.",
+      "sources": [
+        "learning",
+        "adopt"
+      ]
+    },
+    {
+      "name": "llama3",
+      "area": "Work & services",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "AI application teams",
+      "test": "Offer a fixed-price integration test with usage costs visible. Measure team approval separately from personal tool spending.",
+      "sources": [
+        "dev",
+        "support",
+        "software"
+      ]
+    },
+    {
+      "name": "LLMs-Interview-Prep-Guide",
+      "area": "Health & learning",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Developer training leads",
+      "test": "Compare a paid guided integration workshop with self-study using freely available references.",
+      "sources": [
+        "learning",
+        "adopt"
+      ]
+    },
+    {
+      "name": "LLMUnity",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Game developers",
+      "test": "Test a paid in-engine model integration with an explicit usage budget.",
+      "sources": [
+        "support",
+        "dev",
+        "games"
+      ]
+    },
+    {
+      "name": "lobe-chat",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "AI assistant users",
+      "test": "Compare paying for one completed task with a capped monthly plan. Record both refusal and renewal.",
+      "sources": [
+        "ai",
+        "agent",
+        "choice"
+      ]
+    },
+    {
+      "name": "LOOP-Evals",
+      "area": "Research & funding",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Research leads",
+      "test": "Benchmark a pricing forecast against observed decisions before selling an analysis engagement.",
+      "sources": [
+        "synthetic",
+        "bias"
+      ]
+    },
+    {
+      "name": "LTMorphingLabel",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "iOS teams",
+      "test": "Offer maintenance across current devices as part of a UI package. Ask which component blocks a release.",
+      "sources": [
+        "support",
+        "choice"
+      ]
+    },
+    {
+      "name": "magic-spell",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Writing teams",
+      "test": "Offer a paid editing pass after an initial draft. Compare with a per-seat licence.",
+      "sources": [
+        "agent",
+        "ai"
+      ]
+    },
+    {
+      "name": "md2anki",
+      "area": "Health & learning",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Learners",
+      "test": "Compare paid feedback on one exercise with open study materials.",
+      "sources": [
+        "learning",
+        "career"
+      ]
+    },
+    {
+      "name": "meteor-accounts-t9n",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Multilingual site owners",
+      "test": "Offer paid setup for one new locale. Measure completed tasks alongside the owner’s renewal decision.",
+      "sources": [
+        "translate",
+        "adopt"
+      ]
+    },
+    {
+      "name": "meteor-autoform-markdown",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Editors and publishers",
+      "test": "Test paid content migration and template upkeep with a publisher already using this stack.",
+      "sources": [
+        "support",
+        "media"
+      ]
+    },
+    {
+      "name": "meteor-couchdb",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Engineering managers",
+      "test": "Check which production service still depends on this component. Compare a funded compatibility update with replacement.",
+      "sources": [
+        "support",
+        "oss"
+      ]
+    },
+    {
+      "name": "meteor-dochead",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Editors and publishers",
+      "test": "Test paid content migration and template upkeep with a publisher already using this stack.",
+      "sources": [
+        "support",
+        "media"
+      ]
+    },
+    {
+      "name": "meteor-gsap",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Frontend teams",
+      "test": "Test a funded browser compatibility and performance review on an existing user flow.",
+      "sources": [
+        "support",
+        "speed"
+      ]
+    },
+    {
+      "name": "meteor-postcss",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Engineering managers",
+      "test": "Check which production service still depends on this component. Compare a funded compatibility update with replacement.",
+      "sources": [
+        "support",
+        "oss"
+      ]
+    },
+    {
+      "name": "meteor-status",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Engineering managers",
+      "test": "Check which production service still depends on this component. Compare a funded compatibility update with replacement.",
+      "sources": [
+        "support",
+        "oss"
+      ]
+    },
+    {
+      "name": "MGFashionMenuView",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "iOS teams",
+      "test": "Offer maintenance across current devices as part of a UI package. Ask which component blocks a release.",
+      "sources": [
+        "support",
+        "choice"
+      ]
+    },
+    {
+      "name": "mixed-reality-ux-prototyping-scene",
+      "area": "Culture & media",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Spatial design teams",
+      "test": "Compare a paid one-scene prototype with a static walkthrough. Ask for a deposit after the demo.",
+      "sources": [
+        "immersive",
+        "procure"
+      ]
+    },
+    {
+      "name": "modal-hook",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Frontend teams",
+      "test": "Test a funded browser compatibility and performance review on an existing user flow.",
+      "sources": [
+        "support",
+        "speed"
+      ]
+    },
+    {
+      "name": "momentum-flow-router",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Web engineering managers",
+      "test": "Quote an upgrade with route and offline regression checks for the host application.",
+      "sources": [
+        "support",
+        "adopt"
+      ]
+    },
+    {
+      "name": "mud",
+      "area": "Consumer products",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Game or simulation teams",
+      "test": "Confirm the genre. Test an optional content pack in a free non-wagering demo with no paid competitive advantage.",
+      "sources": [
+        "king",
+        "iap",
+        "games"
+      ]
+    },
+    {
+      "name": "nanoclaw",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Automation buyers",
+      "test": "Test a supervised workflow with explicit approvals. Ask for a paid trial after demonstrating time saved.",
+      "sources": [
+        "agent",
+        "ai"
+      ]
+    },
+    {
+      "name": "network-states-lite",
+      "area": "Consumer products",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Game or simulation teams",
+      "test": "Confirm the genre. Test an optional content pack in a free non-wagering demo with no paid competitive advantage.",
+      "sources": [
+        "king",
+        "iap",
+        "games"
+      ]
+    },
+    {
+      "name": "next-auth",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Identity product team",
+      "test": "Compare a supported consent or identity integration with self-maintenance. Verify the authentication use case first.",
+      "sources": [
+        "identity",
+        "privacy"
+      ]
+    },
+    {
+      "name": "next-javascript-solana-starter",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Wallet and protocol teams",
+      "test": "Check whether the team will fund transaction integration, with network costs quoted separately.",
+      "sources": [
+        "blockchain",
+        "payments"
+      ]
+    },
+    {
+      "name": "next-js-multiple-file-image-uploader",
+      "area": "Culture & media",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Photo product teams",
+      "test": "Compare paid gallery setup and image-handling support with the existing upload workflow.",
+      "sources": [
+        "photo",
+        "support"
+      ]
+    },
+    {
+      "name": "Next-Metamask-Fauna",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Wallet and protocol teams",
+      "test": "Check whether the team will fund transaction integration, with network costs quoted separately.",
+      "sources": [
+        "blockchain",
+        "payments"
+      ]
+    },
+    {
+      "name": "next-ts-tailwindcss-i18n",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Multilingual site owners",
+      "test": "Offer paid setup for one new locale. Measure completed tasks alongside the owner’s renewal decision.",
+      "sources": [
+        "translate",
+        "adopt"
+      ]
+    },
+    {
+      "name": "next-typescript-starter",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Web engineering managers",
+      "test": "Quote an upgrade with route and offline regression checks for the host application.",
+      "sources": [
+        "support",
+        "adopt"
+      ]
+    },
+    {
+      "name": "next-wordpress-starter",
+      "area": "Work & services",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "WordPress site owners",
+      "test": "Test a fixed-fee migration and editorial handover on one section of a live site.",
+      "sources": [
+        "adopt",
+        "support"
+      ]
+    },
+    {
+      "name": "nextjs-openai",
+      "area": "Work & services",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "AI application teams",
+      "test": "Offer a fixed-price integration test with usage costs visible. Measure team approval separately from personal tool spending.",
+      "sources": [
+        "dev",
+        "support",
+        "software"
+      ]
+    },
+    {
+      "name": "nextjs-wordpress-frontend",
+      "area": "Work & services",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "WordPress site owners",
+      "test": "Test a fixed-fee migration and editorial handover on one section of a live site.",
+      "sources": [
+        "adopt",
+        "support"
+      ]
+    },
+    {
+      "name": "nextjs-wordpress-theme",
+      "area": "Work & services",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "WordPress site owners",
+      "test": "Test a fixed-fee migration and editorial handover on one section of a live site.",
+      "sources": [
+        "adopt",
+        "support"
+      ]
+    },
+    {
+      "name": "nexu",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Automation buyers",
+      "test": "Test a supervised workflow with explicit approvals. Ask for a paid trial after demonstrating time saved.",
+      "sources": [
+        "agent",
+        "ai"
+      ]
+    },
+    {
+      "name": "NFTbridge",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Wallet and protocol teams",
+      "test": "Check whether the team will fund transaction integration, with network costs quoted separately.",
+      "sources": [
+        "blockchain",
+        "payments"
+      ]
+    },
+    {
+      "name": "noa-for-ios",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "AI assistant users",
+      "test": "Compare paying for one completed task with a capped monthly plan. Record both refusal and renewal.",
+      "sources": [
+        "ai",
+        "agent",
+        "choice"
+      ]
+    },
+    {
+      "name": "node-bleacon",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Venue operators",
+      "test": "Test a consent-based proximity pilot with a defined venue outcome. Ask the venue about installation cost and data retention.",
+      "sources": [
+        "privacy",
+        "procure"
+      ]
+    },
+    {
+      "name": "nova-ios-app",
+      "area": "Culture & media",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Photo product teams",
+      "test": "Compare paid gallery setup and image-handling support with the existing upload workflow.",
+      "sources": [
+        "photo",
+        "support"
+      ]
+    },
+    {
+      "name": "novel",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Writing teams",
+      "test": "Offer a paid editing pass after an initial draft. Compare with a per-seat licence.",
+      "sources": [
+        "agent",
+        "ai"
+      ]
+    },
+    {
+      "name": "ollama-ai-provider",
+      "area": "Work & services",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "AI application teams",
+      "test": "Offer a fixed-price integration test with usage costs visible. Measure team approval separately from personal tool spending.",
+      "sources": [
+        "dev",
+        "support",
+        "software"
+      ]
+    },
+    {
+      "name": "open-canvas",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Writing teams",
+      "test": "Offer a paid editing pass after an initial draft. Compare with a per-seat licence.",
+      "sources": [
+        "agent",
+        "ai"
+      ]
+    },
+    {
+      "name": "open-supply-hub",
+      "area": "Climate & places",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Supply chain teams",
+      "test": "Test payment for verifying one supplier set. Separate business data costs from product premiums.",
+      "sources": [
+        "trace",
+        "open"
+      ]
+    },
+    {
+      "name": "open-wearables",
+      "area": "Health & learning",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Health app teams",
+      "test": "Test a funded wearable data import, including provenance and deletion controls.",
+      "sources": [
+        "health",
+        "healthapp"
+      ]
+    },
+    {
+      "name": "OpenAI-Unity",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Game developers",
+      "test": "Test a paid in-engine model integration with an explicit usage budget.",
+      "sources": [
+        "support",
+        "dev",
+        "games"
+      ]
+    },
+    {
+      "name": "OpenClimate",
+      "area": "Climate & places",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Climate reporting teams",
+      "test": "Ask a sponsor to fund a verified emissions report. Keep payment for reporting separate from offset purchases.",
+      "sources": [
+        "climate",
+        "open"
+      ]
+    },
+    {
+      "name": "openv0",
+      "area": "Work & services",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Software leads",
+      "test": "Compare a paid developer workflow review with a self-serve tool subscription. Measure accepted changes per paid seat.",
+      "sources": [
+        "dev",
+        "agent"
+      ]
+    },
+    {
+      "name": "optimism-starter",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Wallet and protocol teams",
+      "test": "Check whether the team will fund transaction integration, with network costs quoted separately.",
+      "sources": [
+        "blockchain",
+        "payments"
+      ]
+    },
+    {
+      "name": "orion",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Engineering managers",
+      "test": "Check which production service still depends on this component. Compare a funded compatibility update with replacement.",
+      "sources": [
+        "support",
+        "oss"
+      ]
+    },
+    {
+      "name": "ostrio-files-example",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Engineering managers",
+      "test": "Check which production service still depends on this component. Compare a funded compatibility update with replacement.",
+      "sources": [
+        "support",
+        "oss"
+      ]
+    },
+    {
+      "name": "PandocCiter",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Research institutions",
+      "test": "Test institutional funding for reliable publication and citation workflows while preserving open access.",
+      "sources": [
+        "support",
+        "open"
+      ]
+    },
+    {
+      "name": "ParseChat",
+      "area": "Consumer products",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Community operators",
+      "test": "Test a paid private group workspace with a defined moderation service. Separate organiser fees from member WTP.",
+      "sources": [
+        "social",
+        "privacy"
+      ]
+    },
+    {
+      "name": "PASImageView",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "iOS teams",
+      "test": "Offer maintenance across current devices as part of a UI package. Ask which component blocks a release.",
+      "sources": [
+        "support",
+        "choice"
+      ]
+    },
+    {
+      "name": "peerio",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Research institutions",
+      "test": "Test institutional funding for reliable publication and citation workflows while preserving open access.",
+      "sources": [
+        "support",
+        "open"
+      ]
+    },
+    {
+      "name": "photostream",
+      "area": "Culture & media",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Photo product teams",
+      "test": "Compare paid gallery setup and image-handling support with the existing upload workflow.",
+      "sources": [
+        "photo",
+        "support"
+      ]
+    },
+    {
+      "name": "pillar-valley",
+      "area": "Consumer products",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Game or simulation teams",
+      "test": "Confirm the genre. Test an optional content pack in a free non-wagering demo with no paid competitive advantage.",
+      "sources": [
+        "king",
+        "iap",
+        "games"
+      ]
+    },
+    {
+      "name": "pinecone-vercel-starter",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Research and knowledge teams",
+      "test": "Demonstrate a cited answer from an approved dataset. Seek payment for one verified batch against manual review.",
+      "sources": [
+        "agent",
+        "software"
+      ]
+    },
+    {
+      "name": "PinterestSwift",
+      "area": "Culture & media",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Photo product teams",
+      "test": "Compare paid gallery setup and image-handling support with the existing upload workflow.",
+      "sources": [
+        "photo",
+        "support"
+      ]
+    },
+    {
+      "name": "platforms",
+      "area": "Work & services",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Platform operators",
+      "test": "Pitch one paid integration and separate the cost of operating it from the optional managed service.",
+      "sources": [
+        "software",
+        "adopt"
+      ]
+    },
+    {
+      "name": "plurality",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Civic platform operators",
+      "test": "Test funding for implementation and verification through an institutional partner. Keep reference documents open.",
+      "sources": [
+        "open",
+        "identity"
+      ]
+    },
+    {
+      "name": "polkadot-white-paper",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Civic platform operators",
+      "test": "Test funding for implementation and verification through an institutional partner. Keep reference documents open.",
+      "sources": [
+        "open",
+        "identity"
+      ]
+    },
+    {
+      "name": "postgres-new",
+      "area": "Work & services",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Software leads",
+      "test": "Compare a paid developer workflow review with a self-serve tool subscription. Measure accepted changes per paid seat.",
+      "sources": [
+        "dev",
+        "agent"
+      ]
+    },
+    {
+      "name": "PunchClock",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Venue operators",
+      "test": "Test a consent-based proximity pilot with a defined venue outcome. Ask the venue about installation cost and data retention.",
+      "sources": [
+        "privacy",
+        "procure"
+      ]
+    },
+    {
+      "name": "qml-canvas-demos",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Frontend teams",
+      "test": "Test a funded browser compatibility and performance review on an existing user flow.",
+      "sources": [
+        "support",
+        "speed"
+      ]
+    },
+    {
+      "name": "QueryKit",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Engineering managers",
+      "test": "Check which production service still depends on this component. Compare a funded compatibility update with replacement.",
+      "sources": [
+        "support",
+        "oss"
+      ]
+    },
+    {
+      "name": "react-flexview",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Frontend teams",
+      "test": "Test a funded browser compatibility and performance review on an existing user flow.",
+      "sources": [
+        "support",
+        "speed"
+      ]
+    },
+    {
+      "name": "react-flickr-lightbox",
+      "area": "Culture & media",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Photo product teams",
+      "test": "Compare paid gallery setup and image-handling support with the existing upload workflow.",
+      "sources": [
+        "photo",
+        "support"
+      ]
+    },
+    {
+      "name": "react-native-styling-cheat-sheet",
+      "area": "Health & learning",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Learners",
+      "test": "Compare paid feedback on one exercise with open study materials.",
+      "sources": [
+        "learning",
+        "career"
+      ]
+    },
+    {
+      "name": "react-pwa",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Web engineering managers",
+      "test": "Quote an upgrade with route and offline regression checks for the host application.",
+      "sources": [
+        "support",
+        "adopt"
+      ]
+    },
+    {
+      "name": "RecAlign",
+      "area": "Consumer products",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Recommendation users",
+      "test": "Compare paid ranking controls with the default recommendation experience.",
+      "sources": [
+        "choice",
+        "recommend"
+      ]
+    },
+    {
+      "name": "reflex-chat",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "AI assistant users",
+      "test": "Compare paying for one completed task with a capped monthly plan. Record both refusal and renewal.",
+      "sources": [
+        "ai",
+        "agent",
+        "choice"
+      ]
+    },
+    {
+      "name": "repo-chat",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Research and knowledge teams",
+      "test": "Demonstrate a cited answer from an approved dataset. Seek payment for one verified batch against manual review.",
+      "sources": [
+        "agent",
+        "software"
+      ]
+    },
+    {
+      "name": "Restake-Regen",
+      "area": "Climate & places",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Climate reporting teams",
+      "test": "Ask a sponsor to fund a verified emissions report. Keep payment for reporting separate from offset purchases.",
+      "sources": [
+        "climate",
+        "open"
+      ]
+    },
+    {
+      "name": "rsv-pizza",
+      "area": "Consumer products",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Restaurant operators",
+      "test": "Verify the dining use case. Compare a restaurant-funded discovery trial with a diner-paid booking option.",
+      "sources": [
+        "food",
+        "recommend"
+      ]
+    },
+    {
+      "name": "sage",
+      "area": "Work & services",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "WordPress site owners",
+      "test": "Test a fixed-fee migration and editorial handover on one section of a live site.",
+      "sources": [
+        "adopt",
+        "support"
+      ]
+    },
+    {
+      "name": "scaffold-eth",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Wallet and protocol teams",
+      "test": "Check whether the team will fund transaction integration, with network costs quoted separately.",
+      "sources": [
+        "blockchain",
+        "payments"
+      ]
+    },
+    {
+      "name": "scotch",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Unconfirmed project owner",
+      "test": "Confirm current dependencies and license before considering paid support. No product market inferred.",
+      "sources": [
+        "support",
+        "bias"
+      ]
+    },
+    {
+      "name": "sdxl-lightning-demo-app",
+      "area": "Culture & media",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Creative professionals",
+      "test": "Test a one-time paid export with an editing record. Track purchases separately from image generation.",
+      "sources": [
+        "art",
+        "choice"
+      ]
+    },
+    {
+      "name": "selfstarter",
+      "area": "Research & funding",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Campaign organisers",
+      "test": "Compare a hosted fundraising launch with self-hosting and track actual campaign proceeds separately.",
+      "sources": [
+        "give",
+        "creator",
+        "media"
+      ]
+    },
+    {
+      "name": "semantic-search-nextjs-pinecone-langchain-chatgpt",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Research and knowledge teams",
+      "test": "Demonstrate a cited answer from an approved dataset. Seek payment for one verified batch against manual review.",
+      "sources": [
+        "agent",
+        "software"
+      ]
+    },
+    {
+      "name": "Semantic-UI-Calendar",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Frontend teams",
+      "test": "Test a funded browser compatibility and performance review on an existing user flow.",
+      "sources": [
+        "support",
+        "speed"
+      ]
+    },
+    {
+      "name": "slate",
+      "area": "Health & learning",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Developer training leads",
+      "test": "Compare a paid guided integration workshop with self-study using freely available references.",
+      "sources": [
+        "learning",
+        "adopt"
+      ]
+    },
+    {
+      "name": "SlitSlider",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Frontend teams",
+      "test": "Test a funded browser compatibility and performance review on an existing user flow.",
+      "sources": [
+        "support",
+        "speed"
+      ]
+    },
+    {
+      "name": "SNRMusicKit",
+      "area": "Culture & media",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Music product teams",
+      "test": "Test paid music library integration with a maintenance option. Listener subscriptions are a separate market.",
+      "sources": [
+        "music",
+        "support"
+      ]
+    },
+    {
+      "name": "social-app",
+      "area": "Consumer products",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Community operators",
+      "test": "Test a paid private group workspace with a defined moderation service. Separate organiser fees from member WTP.",
+      "sources": [
+        "social",
+        "privacy"
+      ]
+    },
+    {
+      "name": "solver",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Wallet and protocol teams",
+      "test": "Check whether the team will fund transaction integration, with network costs quoted separately.",
+      "sources": [
+        "blockchain",
+        "payments"
+      ]
+    },
+    {
+      "name": "stable-diffusion-2-gui",
+      "area": "Culture & media",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Creative professionals",
+      "test": "Test a one-time paid export with an editing record. Track purchases separately from image generation.",
+      "sources": [
+        "art",
+        "choice"
+      ]
+    },
+    {
+      "name": "stockbot-on-groq",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "AI assistant users",
+      "test": "Compare paying for one completed task with a capped monthly plan. Record both refusal and renewal.",
+      "sources": [
+        "ai",
+        "agent",
+        "choice"
+      ]
+    },
+    {
+      "name": "streamharbour",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Unconfirmed project owner",
+      "test": "Confirm current dependencies and license before considering paid support. No product market inferred.",
+      "sources": [
+        "support",
+        "bias"
+      ]
+    },
+    {
+      "name": "sui-move-intro-course",
+      "area": "Health & learning",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Developer training leads",
+      "test": "Compare a paid guided integration workshop with self-study using freely available references.",
+      "sources": [
+        "learning",
+        "adopt"
+      ]
+    },
+    {
+      "name": "sui-stinky-tofu",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Unconfirmed project owner",
+      "test": "Confirm current dependencies and license before considering paid support. No product market inferred.",
+      "sources": [
+        "support",
+        "bias"
+      ]
+    },
+    {
+      "name": "superagent",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Automation buyers",
+      "test": "Test a supervised workflow with explicit approvals. Ask for a paid trial after demonstrating time saved.",
+      "sources": [
+        "agent",
+        "ai"
+      ]
+    },
+    {
+      "name": "superplane",
+      "area": "Work & services",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Platform operators",
+      "test": "Pitch one paid integration and separate the cost of operating it from the optional managed service.",
+      "sources": [
+        "software",
+        "adopt"
+      ]
+    },
+    {
+      "name": "SuperSearch",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Research and knowledge teams",
+      "test": "Demonstrate a cited answer from an approved dataset. Seek payment for one verified batch against manual review.",
+      "sources": [
+        "agent",
+        "software"
+      ]
+    },
+    {
+      "name": "swarm",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Automation buyers",
+      "test": "Test a supervised workflow with explicit approvals. Ask for a paid trial after demonstrating time saved.",
+      "sources": [
+        "agent",
+        "ai"
+      ]
+    },
+    {
+      "name": "swift",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Engineering managers",
+      "test": "Check which production service still depends on this component. Compare a funded compatibility update with replacement.",
+      "sources": [
+        "support",
+        "oss"
+      ]
+    },
+    {
+      "name": "SwiftFlickrApp",
+      "area": "Culture & media",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Photo product teams",
+      "test": "Compare paid gallery setup and image-handling support with the existing upload workflow.",
+      "sources": [
+        "photo",
+        "support"
+      ]
+    },
+    {
+      "name": "SwiftReference",
+      "area": "Health & learning",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Learners",
+      "test": "Compare paid feedback on one exercise with open study materials.",
+      "sources": [
+        "learning",
+        "career"
+      ]
+    },
+    {
+      "name": "system-prompts-and-models-of-ai-tools",
+      "area": "Work & services",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Software leads",
+      "test": "Compare a paid developer workflow review with a self-serve tool subscription. Measure accepted changes per paid seat.",
+      "sources": [
+        "dev",
+        "agent"
+      ]
+    },
+    {
+      "name": "tap-i18n",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Multilingual site owners",
+      "test": "Offer paid setup for one new locale. Measure completed tasks alongside the owner’s renewal decision.",
+      "sources": [
+        "translate",
+        "adopt"
+      ]
+    },
+    {
+      "name": "tap-i18n-db",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Multilingual site owners",
+      "test": "Offer paid setup for one new locale. Measure completed tasks alongside the owner’s renewal decision.",
+      "sources": [
+        "translate",
+        "adopt"
+      ]
+    },
+    {
+      "name": "TaskQueue",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Engineering managers",
+      "test": "Check which production service still depends on this component. Compare a funded compatibility update with replacement.",
+      "sources": [
+        "support",
+        "oss"
+      ]
+    },
+    {
+      "name": "taxonomy",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Web engineering managers",
+      "test": "Quote an upgrade with route and offline regression checks for the host application.",
+      "sources": [
+        "support",
+        "adopt"
+      ]
+    },
+    {
+      "name": "thirdweb-nftdrop-nextjs",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Wallet and protocol teams",
+      "test": "Check whether the team will fund transaction integration, with network costs quoted separately.",
+      "sources": [
+        "blockchain",
+        "payments"
+      ]
+    },
+    {
+      "name": "timespace",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Location data users",
+      "test": "Offer paid data cleaning or location integration with free access to the underlying open data.",
+      "sources": [
+        "open",
+        "travel"
+      ]
+    },
+    {
+      "name": "TOMSMorphingLabel",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "iOS teams",
+      "test": "Offer maintenance across current devices as part of a UI package. Ask which component blocks a release.",
+      "sources": [
+        "support",
+        "choice"
+      ]
+    },
+    {
+      "name": "top-github-users",
+      "area": "Work & services",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Career or grant programme teams",
+      "test": "Test a funded matching or application review with defined eligibility criteria. Measure who pays for review.",
+      "sources": [
+        "career",
+        "procure"
+      ]
+    },
+    {
+      "name": "TownPass",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Civic platform operators",
+      "test": "Test funding for implementation and verification through an institutional partner. Keep reference documents open.",
+      "sources": [
+        "open",
+        "identity"
+      ]
+    },
+    {
+      "name": "transformers.js-examples",
+      "area": "Work & services",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "AI application teams",
+      "test": "Offer a fixed-price integration test with usage costs visible. Measure team approval separately from personal tool spending.",
+      "sources": [
+        "dev",
+        "support",
+        "software"
+      ]
+    },
+    {
+      "name": "travel-impact-model",
+      "area": "Climate & places",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Travel platforms",
+      "test": "Quote a flight impact integration. Track platform payment separately from travellers’ offset purchases.",
+      "sources": [
+        "travelcarbon",
+        "open"
+      ]
+    },
+    {
+      "name": "trellis-github-deployment",
+      "area": "Work & services",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "WordPress site owners",
+      "test": "Test a fixed-fee migration and editorial handover on one section of a live site.",
+      "sources": [
+        "adopt",
+        "support"
+      ]
+    },
+    {
+      "name": "twitterbio",
+      "area": "Consumer products",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Editorial teams",
+      "test": "Test a paid, reviewed publishing workflow. Count publisher payments separately from reader activity.",
+      "sources": [
+        "social",
+        "media"
+      ]
+    },
+    {
+      "name": "UI-Grid",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Frontend teams",
+      "test": "Test a funded browser compatibility and performance review on an existing user flow.",
+      "sources": [
+        "support",
+        "speed"
+      ]
+    },
+    {
+      "name": "UK_CO2_emissions",
+      "area": "Climate & places",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Climate reporting teams",
+      "test": "Ask a sponsor to fund a verified emissions report. Keep payment for reporting separate from offset purchases.",
+      "sources": [
+        "climate",
+        "open"
+      ]
+    },
+    {
+      "name": "unofficial-bcorp-community-api",
+      "area": "Climate & places",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Supply chain teams",
+      "test": "Test payment for verifying one supplier set. Separate business data costs from product premiums.",
+      "sources": [
+        "trace",
+        "open"
+      ]
+    },
+    {
+      "name": "vanilla-sharing",
+      "area": "Consumer products",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Editorial teams",
+      "test": "Test a paid, reviewed publishing workflow. Count publisher payments separately from reader activity.",
+      "sources": [
+        "social",
+        "media"
+      ]
+    },
+    {
+      "name": "VegaScroll",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "iOS teams",
+      "test": "Offer maintenance across current devices as part of a UI package. Ask which component blocks a release.",
+      "sources": [
+        "support",
+        "choice"
+      ]
+    },
+    {
+      "name": "vercel-examples",
+      "area": "Work & services",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "AI application teams",
+      "test": "Offer a fixed-price integration test with usage costs visible. Measure team approval separately from personal tool spending.",
+      "sources": [
+        "dev",
+        "support",
+        "software"
+      ]
+    },
+    {
+      "name": "vercel-langchain",
+      "area": "Work & services",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "AI application teams",
+      "test": "Offer a fixed-price integration test with usage costs visible. Measure team approval separately from personal tool spending.",
+      "sources": [
+        "dev",
+        "support",
+        "software"
+      ]
+    },
+    {
+      "name": "VideoCover-iOS",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Video service teams",
+      "test": "Offer player and navigation compatibility testing within a maintained release.",
+      "sources": [
+        "support",
+        "film"
+      ]
+    },
+    {
+      "name": "videojs-youtube",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Video service teams",
+      "test": "Offer player and navigation compatibility testing within a maintained release.",
+      "sources": [
+        "support",
+        "film"
+      ]
+    },
+    {
+      "name": "Voyager",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Automation buyers",
+      "test": "Test a supervised workflow with explicit approvals. Ask for a paid trial after demonstrating time saved.",
+      "sources": [
+        "agent",
+        "ai"
+      ]
+    },
+    {
+      "name": "vscode-zotero",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Research institutions",
+      "test": "Test institutional funding for reliable publication and citation workflows while preserving open access.",
+      "sources": [
+        "support",
+        "open"
+      ]
+    },
+    {
+      "name": "Webpilot",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "AI assistant users",
+      "test": "Compare paying for one completed task with a capped monthly plan. Record both refusal and renewal.",
+      "sources": [
+        "ai",
+        "agent",
+        "choice"
+      ]
+    },
+    {
+      "name": "website",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Wallet and protocol teams",
+      "test": "Check whether the team will fund transaction integration, with network costs quoted separately.",
+      "sources": [
+        "blockchain",
+        "payments"
+      ]
+    },
+    {
+      "name": "whoami",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Personal archive users",
+      "test": "Demonstrate local search using a synthetic archive. Compare one-time indexing with a recurring service.",
+      "sources": [
+        "privacy",
+        "choice"
+      ]
+    },
+    {
+      "name": "wikirate",
+      "area": "Climate & places",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Supply chain teams",
+      "test": "Test payment for verifying one supplier set. Separate business data costs from product premiums.",
+      "sources": [
+        "trace",
+        "open"
+      ]
+    },
+    {
+      "name": "workshop",
+      "area": "Health & learning",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Developer training leads",
+      "test": "Compare a paid guided integration workshop with self-study using freely available references.",
+      "sources": [
+        "learning",
+        "adopt"
+      ]
+    },
+    {
+      "name": "wp-graphql-polylang",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Multilingual site owners",
+      "test": "Offer paid setup for one new locale. Measure completed tasks alongside the owner’s renewal decision.",
+      "sources": [
+        "translate",
+        "adopt"
+      ]
+    },
+    {
+      "name": "xebia-ibeacon-lab",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Venue operators",
+      "test": "Test a consent-based proximity pilot with a defined venue outcome. Ask the venue about installation cost and data retention.",
+      "sources": [
+        "privacy",
+        "procure"
+      ]
+    },
+    {
+      "name": "xp-mobile-account-abstraction",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Wallet and protocol teams",
+      "test": "Check whether the team will fund transaction integration, with network costs quoted separately.",
+      "sources": [
+        "blockchain",
+        "payments"
+      ]
+    },
+    {
+      "name": "YouTubeLeftSideMenu",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Video service teams",
+      "test": "Offer player and navigation compatibility testing within a maintained release.",
+      "sources": [
+        "support",
+        "film"
+      ]
+    },
+    {
+      "name": "yuk.wtf",
+      "area": "Climate & places",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "Cleanup campaign sponsors",
+      "test": "Link this fork to the current campaign and test one sponsored outcome across versions.",
+      "sources": [
+        "litter",
+        "give"
+      ]
+    },
+    {
+      "name": "ZFRippleButton",
+      "area": "Digital systems",
+      "fit": "Fork",
+      "archived": false,
+      "buyer": "iOS teams",
+      "test": "Offer maintenance across current devices as part of a UI package. Ask which component blocks a release.",
+      "sources": [
+        "support",
+        "choice"
+      ]
+    },
+    {
+      "name": "ziran-generative-ui",
+      "area": "Consumer products",
+      "fit": "Fork",
+      "archived": true,
+      "buyer": "Ziran shoppers",
+      "test": "Keep the historical UI as a reference. Test paid recommendations inside the maintained Ziran product.",
+      "sources": [
+        "agent",
+        "recommend",
+        "shop"
+      ]
+    }
+  ],
+  "other": [
+    {
+      "area": "Climate & places",
+      "sources": [
+        "adopt",
+        "give"
+      ],
+      "count": 2
+    },
+    {
+      "area": "Climate & places",
+      "sources": [
+        "air",
+        "healthapp"
+      ],
+      "count": 2
+    },
+    {
+      "area": "Climate & places",
+      "sources": [
+        "choice",
+        "harku",
+        "swim"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Climate & places",
+      "sources": [
+        "choice",
+        "weather"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Climate & places",
+      "sources": [
+        "climate",
+        "immersive"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Climate & places",
+      "sources": [
+        "climate",
+        "open"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Climate & places",
+      "sources": [
+        "climate",
+        "travelcarbon"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Climate & places",
+      "sources": [
+        "eggs",
+        "give",
+        "origin",
+        "welfare"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Climate & places",
+      "sources": [
+        "events",
+        "waste"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Climate & places",
+      "sources": [
+        "give",
+        "litter"
+      ],
+      "count": 2
+    },
+    {
+      "area": "Climate & places",
+      "sources": [
+        "give",
+        "litter",
+        "procure"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Climate & places",
+      "sources": [
+        "give",
+        "waste"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Climate & places",
+      "sources": [
+        "harku",
+        "open",
+        "swim"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Climate & places",
+      "sources": [
+        "litter",
+        "support"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Climate & places",
+      "sources": [
+        "open",
+        "waste"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Climate & places",
+      "sources": [
+        "procure",
+        "software",
+        "trace"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Consumer products",
+      "sources": [
+        "agent",
+        "choice",
+        "shop"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Consumer products",
+      "sources": [
+        "agent",
+        "coffee",
+        "origin",
+        "recommend",
+        "shop",
+        "tw"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Consumer products",
+      "sources": [
+        "agent",
+        "recommend",
+        "shop"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Consumer products",
+      "sources": [
+        "choice",
+        "dating",
+        "privacy"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Consumer products",
+      "sources": [
+        "choice",
+        "fashion",
+        "privacy"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Consumer products",
+      "sources": [
+        "choice",
+        "learning"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Consumer products",
+      "sources": [
+        "choice",
+        "recommend"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Consumer products",
+      "sources": [
+        "choice",
+        "shop"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Consumer products",
+      "sources": [
+        "choice",
+        "software"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Consumer products",
+      "sources": [
+        "choice",
+        "translate"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Consumer products",
+      "sources": [
+        "dating",
+        "privacy"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Consumer products",
+      "sources": [
+        "film",
+        "games",
+        "iap"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Consumer products",
+      "sources": [
+        "food",
+        "recommend",
+        "social"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Consumer products",
+      "sources": [
+        "games",
+        "iap",
+        "king"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Consumer products",
+      "sources": [
+        "games",
+        "immersive"
+      ],
+      "count": 2
+    },
+    {
+      "area": "Consumer products",
+      "sources": [
+        "games",
+        "immersive",
+        "wellness"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Consumer products",
+      "sources": [
+        "immersive",
+        "wellness"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Consumer products",
+      "sources": [
+        "privacy",
+        "social"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Consumer products",
+      "sources": [
+        "recommend",
+        "shop",
+        "tw"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Culture & media",
+      "sources": [
+        "accessibility",
+        "adopt",
+        "museum"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Culture & media",
+      "sources": [
+        "accessibility",
+        "events"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Culture & media",
+      "sources": [
+        "accessibility",
+        "give",
+        "museum"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Culture & media",
+      "sources": [
+        "accessibility",
+        "theatre",
+        "translate"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Culture & media",
+      "sources": [
+        "adopt",
+        "events"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Culture & media",
+      "sources": [
+        "adopt",
+        "media"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Culture & media",
+      "sources": [
+        "adopt",
+        "museum"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Culture & media",
+      "sources": [
+        "adopt",
+        "theatre"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Culture & media",
+      "sources": [
+        "ads",
+        "creator",
+        "film"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Culture & media",
+      "sources": [
+        "ads",
+        "creator",
+        "film",
+        "give"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Culture & media",
+      "sources": [
+        "agent",
+        "software",
+        "story"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Culture & media",
+      "sources": [
+        "art",
+        "choice"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Culture & media",
+      "sources": [
+        "art",
+        "immersive",
+        "museum"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Culture & media",
+      "sources": [
+        "art",
+        "immersive",
+        "procure"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Culture & media",
+      "sources": [
+        "choice",
+        "events",
+        "recommend"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Culture & media",
+      "sources": [
+        "creator",
+        "media"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Culture & media",
+      "sources": [
+        "events",
+        "film",
+        "travel"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Culture & media",
+      "sources": [
+        "events",
+        "media"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Culture & media",
+      "sources": [
+        "events",
+        "museum"
+      ],
+      "count": 3
+    },
+    {
+      "area": "Culture & media",
+      "sources": [
+        "film",
+        "museum"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Culture & media",
+      "sources": [
+        "film",
+        "procure"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Culture & media",
+      "sources": [
+        "film",
+        "procure",
+        "story"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Culture & media",
+      "sources": [
+        "give",
+        "media",
+        "open"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Culture & media",
+      "sources": [
+        "immersive",
+        "museum"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Culture & media",
+      "sources": [
+        "immersive",
+        "museum",
+        "tourism"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Culture & media",
+      "sources": [
+        "immersive",
+        "music"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Culture & media",
+      "sources": [
+        "immersive",
+        "photo",
+        "tourism"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Culture & media",
+      "sources": [
+        "immersive",
+        "procure"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Culture & media",
+      "sources": [
+        "media",
+        "museum"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Culture & media",
+      "sources": [
+        "media",
+        "museum",
+        "tourism"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Culture & media",
+      "sources": [
+        "media",
+        "tourism"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Culture & media",
+      "sources": [
+        "museum",
+        "procure"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Culture & media",
+      "sources": [
+        "museum",
+        "support"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Culture & media",
+      "sources": [
+        "museum",
+        "tourism"
+      ],
+      "count": 3
+    },
+    {
+      "area": "Culture & media",
+      "sources": [
+        "museum",
+        "translate"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Culture & media",
+      "sources": [
+        "procure",
+        "software",
+        "story"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Culture & media",
+      "sources": [
+        "procure",
+        "speed"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Culture & media",
+      "sources": [
+        "software",
+        "story"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Digital systems",
+      "sources": [
+        "accessibility",
+        "adopt",
+        "speed"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Digital systems",
+      "sources": [
+        "adopt",
+        "procure",
+        "speed"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Digital systems",
+      "sources": [
+        "adopt",
+        "speed"
+      ],
+      "count": 2
+    },
+    {
+      "area": "Digital systems",
+      "sources": [
+        "adopt",
+        "support"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Digital systems",
+      "sources": [
+        "agent",
+        "choice"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Digital systems",
+      "sources": [
+        "agent",
+        "leak",
+        "payments",
+        "shop"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Digital systems",
+      "sources": [
+        "privacy",
+        "procure",
+        "software"
+      ],
+      "count": 3
+    },
+    {
+      "area": "Digital systems",
+      "sources": [
+        "privacy",
+        "social"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Digital systems",
+      "sources": [
+        "speed",
+        "support"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Health & learning",
+      "sources": [
+        "adopt",
+        "speed",
+        "translate"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Health & learning",
+      "sources": [
+        "beauty",
+        "choice"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Health & learning",
+      "sources": [
+        "beauty",
+        "healthapp"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Health & learning",
+      "sources": [
+        "career",
+        "learning"
+      ],
+      "count": 2
+    },
+    {
+      "area": "Health & learning",
+      "sources": [
+        "choice",
+        "fitness"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Health & learning",
+      "sources": [
+        "choice",
+        "healthapp",
+        "nutrition"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Health & learning",
+      "sources": [
+        "choice",
+        "language",
+        "learning"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Health & learning",
+      "sources": [
+        "choice",
+        "learning"
+      ],
+      "count": 3
+    },
+    {
+      "area": "Health & learning",
+      "sources": [
+        "coffee",
+        "food",
+        "healthapp",
+        "nutrition"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Health & learning",
+      "sources": [
+        "fitness",
+        "healthapp"
+      ],
+      "count": 4
+    },
+    {
+      "area": "Health & learning",
+      "sources": [
+        "health",
+        "healthapp"
+      ],
+      "count": 2
+    },
+    {
+      "area": "Health & learning",
+      "sources": [
+        "health",
+        "healthapp",
+        "privacy"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Health & learning",
+      "sources": [
+        "healthapp",
+        "privacy"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Health & learning",
+      "sources": [
+        "language",
+        "learning"
+      ],
+      "count": 2
+    },
+    {
+      "area": "Health & learning",
+      "sources": [
+        "learning",
+        "procure"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Health & learning",
+      "sources": [
+        "nutrition",
+        "privacy"
+      ],
+      "count": 2
+    },
+    {
+      "area": "Research & funding",
+      "sources": [
+        "agent",
+        "dev",
+        "synthetic"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Research & funding",
+      "sources": [
+        "agent",
+        "leak",
+        "open"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Research & funding",
+      "sources": [
+        "bias",
+        "procure"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Research & funding",
+      "sources": [
+        "bias",
+        "software"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Research & funding",
+      "sources": [
+        "career",
+        "give",
+        "procure"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Research & funding",
+      "sources": [
+        "give",
+        "procure"
+      ],
+      "count": 2
+    },
+    {
+      "area": "Research & funding",
+      "sources": [
+        "media",
+        "open"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Travel & access",
+      "sources": [
+        "adopt",
+        "support"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Travel & access",
+      "sources": [
+        "broadband",
+        "choice"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Travel & access",
+      "sources": [
+        "broadband",
+        "hotspot",
+        "wifi"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Travel & access",
+      "sources": [
+        "broadband",
+        "procure",
+        "wifi"
+      ],
+      "count": 2
+    },
+    {
+      "area": "Travel & access",
+      "sources": [
+        "broadband",
+        "support"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Travel & access",
+      "sources": [
+        "choice",
+        "film"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Travel & access",
+      "sources": [
+        "choice",
+        "hotspot"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Travel & access",
+      "sources": [
+        "choice",
+        "hotspot",
+        "identity"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Travel & access",
+      "sources": [
+        "choice",
+        "hotspot",
+        "wifi"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Travel & access",
+      "sources": [
+        "choice",
+        "privacy",
+        "travel"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Travel & access",
+      "sources": [
+        "choice",
+        "travel"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Travel & access",
+      "sources": [
+        "delay",
+        "travel"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Travel & access",
+      "sources": [
+        "events",
+        "travel"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Travel & access",
+      "sources": [
+        "procure",
+        "transit"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Travel & access",
+      "sources": [
+        "tourism",
+        "translate"
+      ],
+      "count": 2
+    },
+    {
+      "area": "Travel & access",
+      "sources": [
+        "tourism",
+        "travel"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Travel & access",
+      "sources": [
+        "transit",
+        "travel"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Work & services",
+      "sources": [
+        "adopt",
+        "agent",
+        "software"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Work & services",
+      "sources": [
+        "adopt",
+        "media"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Work & services",
+      "sources": [
+        "adopt",
+        "museum",
+        "procure"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Work & services",
+      "sources": [
+        "adopt",
+        "open",
+        "software"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Work & services",
+      "sources": [
+        "adopt",
+        "privacy",
+        "software"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Work & services",
+      "sources": [
+        "adopt",
+        "procure"
+      ],
+      "count": 4
+    },
+    {
+      "area": "Work & services",
+      "sources": [
+        "adopt",
+        "procure",
+        "speed"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Work & services",
+      "sources": [
+        "adopt",
+        "software"
+      ],
+      "count": 2
+    },
+    {
+      "area": "Work & services",
+      "sources": [
+        "adopt",
+        "speed"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Work & services",
+      "sources": [
+        "agent",
+        "career"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Work & services",
+      "sources": [
+        "agent",
+        "career",
+        "procure"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Work & services",
+      "sources": [
+        "agent",
+        "software"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Work & services",
+      "sources": [
+        "bias",
+        "procure"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Work & services",
+      "sources": [
+        "career",
+        "software"
+      ],
+      "count": 2
+    },
+    {
+      "area": "Work & services",
+      "sources": [
+        "choice",
+        "software"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Work & services",
+      "sources": [
+        "film",
+        "procure"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Work & services",
+      "sources": [
+        "identity",
+        "software"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Work & services",
+      "sources": [
+        "media",
+        "procure"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Work & services",
+      "sources": [
+        "privacy",
+        "procure",
+        "software"
+      ],
+      "count": 1
+    },
+    {
+      "area": "Work & services",
+      "sources": [
+        "procure",
+        "translate"
+      ],
+      "count": 1
+    }
+  ]
+}

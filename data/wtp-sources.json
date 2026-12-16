@@ -1,0 +1,722 @@
+{
+  "broadband": {
+    "key": "broadband",
+    "title": "Willingness to pay for broadband: A case study of Wisconsin",
+    "year": "2024",
+    "url": "https://doi.org/10.1016/j.telpol.2024.102873",
+    "method": "Stated choice experiment, Wisconsin households, 2022 survey",
+    "finding": "Estimated monthly WTP for greater reliability ranged from US$10 to $38 by income. Extra speed delivered diminishing value.",
+    "limit": "Home internet service in one US state. This does not price a testing app or a venue audit.",
+    "type": "Stated demand"
+  },
+  "wifi": {
+    "key": "wifi",
+    "title": "UNFPA U.S. Market Sentiment Survey for the Caribbean, p. 116",
+    "year": "2025",
+    "url": "https://caribbean.unfpa.org/sites/default/files/pub-pdf/2025-07/Full%20Report%20-%20UNFPA%20-%20Survey%20Findings.pdf#page=116",
+    "method": "Stated hotel premium drivers, US survey of women, multiple selections",
+    "finding": "High-speed WiFi drew 7.4% of feature selections that could justify paying more for accommodation, behind airport transfers at 9.7%.",
+    "limit": "Share of selections, not share of guests or size of premium. The survey did not test independent verification.",
+    "type": "Stated demand"
+  },
+  "privacy": {
+    "key": "privacy",
+    "title": "Genuine Choices in Pay or Okay",
+    "year": "2025",
+    "url": "https://noyb.eu/sites/default/files/2025-12/noyb_Consent_or%20Pay_Study_User_Choice.pdf",
+    "method": "Hypothetical consent choices and fair prices, 510 Austrian participants, commissioned by noyb",
+    "finding": "More than 60% considered €0 the appropriate subscription price. Around 88% opted for tracking when the alternative was payment.",
+    "limit": "A media subscription bundled privacy and ad removal. Fair price is distinct from maximum WTP or compliance spending.",
+    "type": "Stated demand"
+  },
+  "payments": {
+    "key": "payments",
+    "title": "Two-Sided Financial Technology Underadoption: Experimental Evidence from Jordan",
+    "year": "2024",
+    "url": "https://www.tse-fr.eu/publications/working-paper/two-sided-financial-technology-underadoption-experimental-evidence",
+    "method": "Incentive-compatible field experiment, Jordan, TSE working paper 24-1582",
+    "finding": "Consumers valued interoperable mobile wallets at about 35% of the market price, merchants at about 40%.",
+    "limit": "Local wallet adoption costs and network coverage matter. Separate merchants from consumers in any pricing test.",
+    "type": "Transactions & bids"
+  },
+  "identity": {
+    "key": "identity",
+    "title": "Consumer Insights from South Korea’s Publicly Accredited e-Payment Electronic Certification System by Evaluating Security Preferences and Willingness to Pay",
+    "year": "2025",
+    "url": "https://doi.org/10.1007/s44227-025-00064-1",
+    "method": "Conjoint survey of 315 South Korean e-commerce users, fielded in 2014",
+    "finding": "Compatibility and transaction data integrity influenced preferences significantly. Authentication alone showed no significant premium.",
+    "limit": "Older certification system. The result cannot price current digital ID, biometrics or agent credentials.",
+    "type": "Stated demand"
+  },
+  "ai": {
+    "key": "ai",
+    "title": "Competition in Generative AI: Evidence from Consumer Demand",
+    "year": "2026",
+    "url": "https://www.hbs.edu/ris/Publication%20Files/27-037_696c8ae5-6d49-4b7d-a2ec-e02c45f78ddb.pdf",
+    "method": "Observed US card transactions covering 174 million consumers, working paper",
+    "finding": "As of April 2026, an estimated 2.9% of US consumers paid for a major generative AI service. Nearly all payers chose plans at US$30/month or less.",
+    "limit": "Observed consumer subscriptions reveal purchases at available prices, not maximum WTP or enterprise budgets.",
+    "type": "Transactions & bids"
+  },
+  "dev": {
+    "key": "dev",
+    "title": "BairesDev Dev Barometer Q4 2026",
+    "year": "2026",
+    "url": "https://www.bairesdev.com/blog/dev-barometer-q4-2026-ai-access/",
+    "method": "Self-reported expenditure, 1,194 software developers in 55 countries, October 2026",
+    "finding": "60% said they had spent personal funds in the past year on AI tools used at work.",
+    "limit": "Vendor survey concentrated in Latin America. Work-related AI spending does not value an individual library or tool.",
+    "type": "Other signals"
+  },
+  "oss": {
+    "key": "oss",
+    "title": "2024 Open Source Software Funding Report",
+    "year": "2024",
+    "url": "https://opensourcefundingsurvey2024.com/",
+    "method": "Reported contribution value, 159 respondents, GitHub, Linux Foundation and Harvard researchers",
+    "finding": "The sample reported US$1.7 billion in annual contributions, with employee labour accounting for 86% of value.",
+    "limit": "In-kind labour dominates. This is neither a cash market estimate for a component nor a measure of customer WTP.",
+    "type": "Other signals"
+  },
+  "software": {
+    "key": "software",
+    "title": "Business Use of Online Platforms: Competition, Satisfaction and Willingness to Pay",
+    "year": "2025",
+    "url": "https://www.wifo.ac.at/wp-content/uploads/upload-3799/wp_2025_701.pdf",
+    "method": "Enterprise survey of 1,380 Austrian firms, WIFO working paper 701",
+    "finding": "Greater satisfaction was associated with more willingness to pay for platform services. Easy switching was associated with less.",
+    "limit": "Correlational stated willingness to pay more. No licence price for bespoke software or services follows.",
+    "type": "Stated demand"
+  },
+  "blockchain": {
+    "key": "blockchain",
+    "title": "Building trust takes time: limits to arbitrage for blockchain-based assets",
+    "year": "2024",
+    "url": "https://doi.org/10.1093/rof/rfae004",
+    "method": "Observed Bitcoin transactions from January 2018 to October 2019, table 2",
+    "finding": "The median settlement fee was US$0.28 and the mean US$1.98. Higher fees increased the chance of inclusion in the next block.",
+    "limit": "Historical transaction fees measure payment for settlement priority. They do not establish demand for tokens or app subscriptions.",
+    "type": "Transactions & bids"
+  },
+  "social": {
+    "key": "social",
+    "title": "World Happiness Report 2026, chapter 6: Social media, wasting time, and product traps",
+    "year": "2026",
+    "url": "https://www.worldhappiness.report/ed/2026/social-media-wasting-time-and-product-traps/",
+    "method": "US stated WTP and willingness to accept compensation, full survey N=828, tables 6.1 and 6.2",
+    "finding": "Current Facebook users had median WTP of US$5 per month versus US$99 in compensation to stop using it for a month.",
+    "limit": "The chapter reports earlier survey research. Losing an established network can be costly even when stated demand is low.",
+    "type": "Stated demand"
+  },
+  "ads": {
+    "key": "ads",
+    "title": "European Media Industry Outlook, figure 21",
+    "year": "2025",
+    "url": "https://data.consilium.europa.eu/doc/document/ST-12608-2025-INIT/en/pdf#page=42",
+    "method": "EU survey on streaming choices and stated preferences, N=22,703",
+    "finding": "25% reported choosing a cheaper ad-supported plan. Among those avoiding ad-supported streaming, 48% preferred paying extra to avoid interruptions.",
+    "limit": "The 48% refers to a subgroup. No incremental price was measured.",
+    "type": "Stated demand"
+  },
+  "swim": {
+    "key": "swim",
+    "title": "Value of bathing waters and influence of bathing water quality: final research report",
+    "year": "2018",
+    "url": "https://www.gov.scot/publications/value-bathing-waters-influence-bathing-water-quality-final-research-report/pages/2/",
+    "method": "Scottish government study combining travel costs at five bathing sites with stated preferences",
+    "finding": "Recreational value averaged £8.90 per person per visit. Households valued a 1% reduction in the number of Scottish beaches failing water standards at £0.93 per year.",
+    "limit": "Older Scottish public-benefit estimates. Neither figure is a fee for swimming or an app.",
+    "type": "Mixed valuation"
+  },
+  "air": {
+    "key": "air",
+    "title": "Misbeliefs, Experience, and Technology Adoption: Evidence from Air Purifiers in Bangladesh",
+    "year": "2025",
+    "url": "https://www.povertyactionlab.org/sites/default/files/research-paper/hh_air_purifiers_bd%20%281%29.pdf",
+    "method": "Dhaka field experiment with purchase incentives, 1,008 households at baseline",
+    "finding": "Mean purifier WTP was below a tenth of retail cost. Monitors changed perceptions of indoor pollution without raising purifier WTP.",
+    "limit": "Working paper. Household equipment decisions may differ from workplace procurement or monitoring subscriptions.",
+    "type": "Transactions & bids"
+  },
+  "waste": {
+    "key": "waste",
+    "title": "Assessing residents’ preference and willingness to pay for waste classification service modes: Evidence from discrete choice experiments in Beijing",
+    "year": "2025",
+    "url": "https://doi.org/10.1016/j.wasman.2025.114961",
+    "method": "Beijing household waste sorting choice experiment and fee questions",
+    "finding": "Nearly 65% expressed willingness to pay for sorting services. The preferred price was US$3 to $4.50 per household per month. Proximity and sorting time mattered.",
+    "limit": "Stated service fees in Beijing give little guidance on municipal software budgets.",
+    "type": "Stated demand"
+  },
+  "litter": {
+    "key": "litter",
+    "title": "Public preferences for marine plastic litter management across Europe",
+    "year": "2023",
+    "url": "https://doi.org/10.1016/j.ecolecon.2022.107609",
+    "method": "Discrete choice experiment across eight European countries and four seas",
+    "finding": "Respondents valued both plastic removal and prevention and preferred coordinated European action. WTP differed significantly across countries and seas.",
+    "limit": "Public policy preferences do not measure sponsor budgets or donations to a cleanup event.",
+    "type": "Stated demand"
+  },
+  "climate": {
+    "key": "climate",
+    "title": "Willingness to Pay for Carbon Mitigation: Field Evidence from the Market for Carbon Offsets",
+    "year": "2026",
+    "url": "https://doi.org/10.1093/rfs/hhaf054",
+    "method": "Randomized supermarket offset checkout experiment and a separate survey",
+    "finding": "Estimated WTP per extra tonne of CO₂ mitigated was €0 at baseline and €16 when the firm disclosed its cost contribution. Survey WTP was €238 per tonne.",
+    "limit": "The baseline result concerns additional mitigation. Shoppers still bought offsets.",
+    "type": "Transactions & bids"
+  },
+  "origin": {
+    "key": "origin",
+    "title": "To label or not to label? A meta-regression analysis of consumer willingness to pay for sustainability claims",
+    "year": "2026",
+    "url": "https://doi.org/10.1016/j.tifs.2025.105435",
+    "method": "Meta-regression of food label valuation studies",
+    "finding": "The pooled premium was 29% across sustainability labels. Geographic origin and animal welfare attracted higher premiums than carbon claims.",
+    "limit": "The pooled mean varies by category and price. It cannot establish demand for a shopping assistant.",
+    "type": "Stated demand"
+  },
+  "welfare": {
+    "key": "welfare",
+    "title": "U.S. Consumer Preferences for Cage-Free Eggs and Hen Housing Policies",
+    "year": "2026",
+    "url": "https://doi.org/10.1002/agr.22068",
+    "method": "US best-worst policy rankings and discrete choice experiments",
+    "finding": "The standalone cage-free label drew the smallest premium among less confined options. Respondents ranked subsidies and labeling above bans.",
+    "limit": "US product preferences and policy choices are separate measures. Local responses in Estonia need testing.",
+    "type": "Stated demand"
+  },
+  "fashion": {
+    "key": "fashion",
+    "title": "Experimental evidence on consumers’ willingness to pay in the sustainable fashion industry",
+    "year": "2025",
+    "url": "https://doi.org/10.1038/s41598-025-23008-9",
+    "method": "Incentivized bag-versus-cash choices by 90 students in Bari, Italy",
+    "finding": "Perceived visual and material quality and production costs were positively associated with WTP for the most circular bag.",
+    "limit": "Small student sample, three binding payouts. Apparel and fashion software need separate tests.",
+    "type": "Transactions & bids"
+  },
+  "coffee": {
+    "key": "coffee",
+    "title": "Beans, Blockchain, and Beliefs: How German Consumers Perceive Value in Sustainable Coffee Certifications",
+    "year": "2026",
+    "url": "https://www.mdpi.com/2071-1050/18/10/5159",
+    "method": "German quota survey of 400 people with three consumer clusters",
+    "finding": "Segment averages for blockchain-certified coffee ranged from €13.37 to €18.41 per 500 g against a €11.49 Fairtrade reference.",
+    "limit": "Hypothetical, anchored retail prices. The high estimate reflects the most enthusiastic segment.",
+    "type": "Stated demand"
+  },
+  "weather": {
+    "key": "weather",
+    "title": "The Value of the Met Office Public Weather Service to the General Public",
+    "year": "2024",
+    "url": "https://londoneconomics.co.uk/publication/the-value-of-the-met-office-public-weather-service-to-the-general-public/",
+    "method": "UK contingent valuation and choice experiment commissioned by the Met Office",
+    "finding": "The central estimate for the public service was £21.33 per person per year. Respondents also valued rainfall accuracy, forecast horizon and time resolution separately.",
+    "limit": "Public-service valuation includes benefits already available to users. Private app demand is a separate question.",
+    "type": "Stated demand"
+  },
+  "travelcarbon": {
+    "key": "travelcarbon",
+    "title": "Willingness-to-pay for carbon dioxide offsets: Field evidence on revealed preferences in the aviation industry",
+    "year": "2022",
+    "url": "https://doi.org/10.1016/j.gloenvcha.2022.102470",
+    "method": "Preregistered observational study of 63,520 European airline bookings",
+    "finding": "Median willingness to pay for voluntary flight offsets was zero. Estimated mean WTP was about €1 per tonne of CO₂.",
+    "limit": "One airline and checkout context. Choosing a lower-emission itinerary is a different decision.",
+    "type": "Transactions & bids"
+  },
+  "trace": {
+    "key": "trace",
+    "title": "Chinese consumer preferences and willingness to pay for blockchain-traceable aquatic products",
+    "year": "2026",
+    "url": "https://doi.org/10.3389/fsufs.2025.1728028",
+    "method": "Chinese online discrete choice experiment with 226 valid responses",
+    "finding": "Modelled WTP for blockchain traceability on shrimp was CNY 45.61 per 500 g versus CNY 30.98 for conventional traceability. Origin and production details also mattered.",
+    "limit": "Product-specific hypothetical choices. This does not estimate what suppliers pay for traceability software.",
+    "type": "Stated demand"
+  },
+  "museum": {
+    "key": "museum",
+    "title": "Measuring the value of the digital offer of galleries and museums",
+    "year": "2023",
+    "url": "https://www.gov.uk/government/publications/measuring-the-value-of-the-digital-offer-of-galleries-and-museums",
+    "method": "UK government contingent valuation, four museums and galleries, table 4.6",
+    "finding": "Mean household WTP for online access ranged from £3.27 to £4.93 per month across sites. Overall, 44% bid zero.",
+    "limit": "Hypothetical household subscriptions for previously free content. Museum procurement budgets require a separate test.",
+    "type": "Stated demand"
+  },
+  "theatre": {
+    "key": "theatre",
+    "title": "Indigo Share Ireland Audience Overview Report, 2022 (Indigo-Ltd)",
+    "year": "2023",
+    "url": "https://performingartsforum.ie/assets/uploads/Audience-Overview-2023-Indigo-Share-Ireland-final-report-1.pdf#page=39",
+    "method": "5,058 responses via 35 Irish cultural organisations, performing arts ticket question",
+    "finding": "30% said they would pay extra for the best seats. Another 67% were willing to attend at a price they considered reasonable.",
+    "limit": "Frequent attendees dominate the sample. No euro threshold or incremental value of accessibility was measured.",
+    "type": "Stated demand"
+  },
+  "film": {
+    "key": "film",
+    "title": "Experimental evidence on demand for on-demand entertainment",
+    "year": "2019",
+    "url": "https://doi.org/10.1016/j.jebo.2019.03.017",
+    "method": "Stated choices among cinema, TV and streaming options varying cost, delay and quality",
+    "finding": "How much viewers valued each option depended on their interest in a particular film or series before the choice.",
+    "limit": "An older viewing market. Separate fans from uncommitted viewers before testing a price for a new title.",
+    "type": "Stated demand"
+  },
+  "music": {
+    "key": "music",
+    "title": "Estimating demand for subscription products: Identification of willingness to pay without price variation",
+    "year": "2024",
+    "url": "https://doi.org/10.1287/mksc.2021.0426",
+    "method": "Economic model using daily listening and monthly subscription choices at one music service",
+    "finding": "Older users listened less yet had higher estimated WTP. Engagement time alone would have ranked their value incorrectly.",
+    "limit": "Model estimates rely on assumptions about leisure time. Music lessons may have different renewal drivers.",
+    "type": "Transactions & bids"
+  },
+  "art": {
+    "key": "art",
+    "title": "The effort heuristic in the generative age: Why consumers aesthetically appreciate AI art but refuse to pay",
+    "year": "2026",
+    "url": "https://doi.org/10.1016/j.jretconser.2026.104843",
+    "method": "One field experiment and four online scenarios comparing AI and human artworks",
+    "finding": "Viewers liked the works similarly but placed lower monetary value on AI art. Showing the artist’s actual editing and curation reduced that discount.",
+    "limit": "Effects varied by payment format. The study does not price commissions or software.",
+    "type": "WTP experiment"
+  },
+  "events": {
+    "key": "events",
+    "title": "Willingness to pay for sustainable practices at music festivals: Insights from festival attendees",
+    "year": "2026",
+    "url": "https://doi.org/10.1108/IJEFM-07-2025-0112",
+    "method": "Survey of 326 previous music festival attendees, adjusted for hypothetical bias",
+    "finding": "Respondents expressed a mean 10.77% premium for festival sustainability practices after adjustment. The model explained only 16.3% of variation.",
+    "limit": "An estimated premium for music festivals. Conferences, free events and organiser software require different buyers and tests.",
+    "type": "Stated demand"
+  },
+  "tourism": {
+    "key": "tourism",
+    "title": "What interpretation service are cultural tourists willing to pay for? A choice-experiment approach for cultural heritage sites in China",
+    "year": "2023",
+    "url": "https://doi.org/10.1016/j.tmp.2023.101091",
+    "method": "Discrete choice experiment with 536 online respondents in China",
+    "finding": "Shorter interpretation had the highest marginal WTP at RMB 134. Locally distinctive stories and architecture also added value.",
+    "limit": "This is a relative attribute value within the experiment. It cannot be used as a ticket price.",
+    "type": "Stated demand"
+  },
+  "immersive": {
+    "key": "immersive",
+    "title": "An analysis of the consumer profile and the willingness to pay in immersive virtual tourism",
+    "year": "2024",
+    "url": "https://doi.org/10.1016/j.jdmm.2024.100929",
+    "method": "Questionnaire responses modelled with a neural network",
+    "finding": "Perceived usefulness and prior engagement with virtual tourism predicted higher WTP. Extensive technical experience could predict lower WTP.",
+    "limit": "Associations in self-reported virtual travel preferences. No causal premium for a headset or 3D production.",
+    "type": "Stated demand"
+  },
+  "media": {
+    "key": "media",
+    "title": "Reuters Institute Digital News Report 2024: How much do people pay for online news?",
+    "year": "2024",
+    "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2024/how-much-do-people-pay-online-news-what-might-encourage-others-pay",
+    "method": "Cross-market survey of current non-payers, report page 51",
+    "finding": "69% of UK non-payers would pay nothing for a digital news subscription. Another 15% indicated £2 to £5 per month.",
+    "limit": "The UK example concerns general news. Specialist newsletters and institutional briefings need their own price tests.",
+    "type": "Stated demand"
+  },
+  "creator": {
+    "key": "creator",
+    "title": "Should subscription-based content creators display their earnings on crowdfunding platforms? Evidence from Patreon",
+    "year": "2021",
+    "url": "https://doi.org/10.1016/j.jbvi.2021.e00264",
+    "method": "Natural experiment around Patreon’s 2017 change to earnings visibility",
+    "finding": "Creators who hid their earnings gained more subscribers than the model estimated they would have gained with earnings visible.",
+    "limit": "Indirect evidence from paid membership counts, with self-selection into hiding earnings. No maximum price was elicited.",
+    "type": "Transactions & bids"
+  },
+  "photo": {
+    "key": "photo",
+    "title": "Shared social responsibility: A field experiment in pay-what-you-want pricing and charitable giving",
+    "year": "2010",
+    "url": "https://doi.org/10.1126/science.1186744",
+    "method": "Field experiment with 113,047 people offered souvenir photographs",
+    "finding": "Under voluntary pricing, directing half to charity raised average payment per buyer from $0.92 to $5.33. Purchase rates fell from 8.39% to 4.49%.",
+    "limit": "Observed payments at a leisure attraction. Professional photography and image licensing involve different rights and buyers.",
+    "type": "Transactions & bids"
+  },
+  "games": {
+    "key": "games",
+    "title": "Game purchasing behavior in an era of choice",
+    "year": "2026",
+    "url": "https://new.newzoo.com/reports/game-purchasing-behavior-in-an-era-of-choice",
+    "method": "Newzoo survey of 6,166 premium PC and console players across six markets, backed by G2A",
+    "finding": "73% said they were more inclined to wait for discounts than before. Nearly 60% of purchases came after launch month.",
+    "limit": "Indirect evidence about price sensitivity among premium players. Indie and mobile games need separate price tests.",
+    "type": "Other signals"
+  },
+  "health": {
+    "key": "health",
+    "title": "Personal health records in the Netherlands: potential user preferences quantified by a discrete choice experiment",
+    "year": "2016",
+    "url": "https://doi.org/10.1093/jamia/ocw158",
+    "method": "Dutch discrete choice experiment, 1,443 respondents",
+    "finding": "Who stored the record mattered most to both adopter groups. The group most inclined to refuse, estimated at 43%, cared most about cost.",
+    "limit": "Older stated choices about record systems. The study priced annual cost per person, not a subscription at checkout.",
+    "type": "Stated demand"
+  },
+  "fitness": {
+    "key": "fitness",
+    "title": "Unveiling Consumer Preferences and Intentions for Cocreated Features of a Combined Diet and Physical Activity App: Cross-Sectional Study in 4 European Countries",
+    "year": "2023",
+    "url": "https://doi.org/10.2196/44993",
+    "method": "Web survey of 212 adults aged 23 to 50 in France, Italy, the UK and Germany",
+    "finding": "People preferred workouts, exercise tips and progress charts. Positive views of social support and mindfulness predicted stated willingness to pay.",
+    "limit": "Small cross-sectional sample. Feature popularity and predicted payment can differ.",
+    "type": "Stated demand"
+  },
+  "wellness": {
+    "key": "wellness",
+    "title": "Sauna tourism in Fuengirola: Can you make a living with a sauna?",
+    "year": "2016",
+    "url": "https://www.theseus.fi/bitstream/handle/10024/121741/thesis_Jaakko_Vainionpaa.pdf",
+    "method": "Tourism thesis, questionnaire and interviews with Finnish visitors in Fuengirola, Spain",
+    "finding": "Surveyed hourly price tolerance averaged €8.50. Private group booking estimates differed sharply across the survey and interviews.",
+    "limit": "Older local student study on physical sauna use. Treat it as a guide to testing ticket formats only.",
+    "type": "Stated demand"
+  },
+  "nutrition": {
+    "key": "nutrition",
+    "title": "Assessing Consumer Willingness to Pay for Nutritional Information Using a Dietary App",
+    "year": "2022",
+    "url": "https://doi.org/10.3390/nu14235023",
+    "method": "Discrete choice experiment, 204 people in Sari, Iran",
+    "finding": "Estimated values were 23,000 tomans for fat alerts, 21,000 for salt and 13,000 for allergy alerts. Quarterly payment outranked monthly or annual payment.",
+    "limit": "Local convenience sample. Estimates apply to attributes in a hypothetical app.",
+    "type": "Stated demand"
+  },
+  "beauty": {
+    "key": "beauty",
+    "title": "Assessing Market Potential for Lycium-Based Skincare in the U.S.: Consumer Preferences and Economic Valuation",
+    "year": "2026",
+    "url": "https://doi.org/10.1002/agr.70118",
+    "method": "US online panel, 428 participants choosing hypothetical skin creams in 2022",
+    "finding": "For Lycium skin creams, estimated attribute values were US$10.60 for organic status and US$6.35 for US origin.",
+    "limit": "Specific skincare ingredient in a US experiment. Transfer to hair care or digital guidance is weak.",
+    "type": "Stated demand"
+  },
+  "dating": {
+    "key": "dating",
+    "title": "Willingness to Pay for a Dating App: Psychological Correlates",
+    "year": "2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36767468/",
+    "method": "Survey comparing self-reported payers and non-payers among 1,159 Tinder users",
+    "finding": "People who paid reported stronger motives for using the service, more contacts and greater satisfaction.",
+    "limit": "Payment status is an association. No price ceiling or causal improvement in dating outcomes was established.",
+    "type": "Other signals"
+  },
+  "learning": {
+    "key": "learning",
+    "title": "Do college students demand lower tuition for online learning? Empirical evidence from choice experiments during COVID-19",
+    "year": "2025",
+    "url": "https://doi.org/10.1080/09645292.2024.2318215",
+    "method": "Choice experiments at a US land-grant university",
+    "finding": "Relative to in-person tuition, students sought discounts of 30% for fully online courses and 7% for hybrid delivery.",
+    "limit": "Pandemic conditions and degree tuition limit transfer to independent courses or apps.",
+    "type": "Stated demand"
+  },
+  "language": {
+    "key": "language",
+    "title": "Duolingo Q3 FY2026 shareholder letter",
+    "year": "2026",
+    "url": "https://investors.duolingo.com/static-files/e1ee336e-b024-486f-875c-afd722653067",
+    "method": "Company-reported paid subscriber counts, September 2026",
+    "finding": "Duolingo reported 13.1 million paying subscribers at quarter end, up from 11.5 million a year earlier.",
+    "limit": "Subscription uptake only. Company-wide totals include multiple subjects and reveal no WTP for a specific language or feature.",
+    "type": "Other signals"
+  },
+  "career": {
+    "key": "career",
+    "title": "Job Seekers’ Beliefs and Preferences over Wages and Benefits: Experimental Evidence from Online Job Boards",
+    "year": "2026",
+    "url": "https://igier.unibocconi.eu/research/working-papers/job-seekers-beliefs-and-preferences-over-wages-and-benefits-experimental",
+    "method": "Swiss field experiment with 265,000 job-board users plus belief elicitation, working paper",
+    "finding": "Job seekers valued working from home at an estimated 8% of wages and employer-sponsored childcare at 6%.",
+    "limit": "These are wage equivalents of job attributes. Demand for a paid job matching service remains unmeasured.",
+    "type": "Transactions & bids"
+  },
+  "travel": {
+    "key": "travel",
+    "title": "Who is willing to pay for travel time savings and how much? An iterative bidding contingent valuation study in Mumbai",
+    "year": "2026",
+    "url": "https://doi.org/10.1016/j.tra.2026.105042",
+    "method": "Contingent valuation with successive bids, Mumbai, India",
+    "finding": "Some travellers valued time savings at zero. Values peaked for car travel to work or education during the morning rush.",
+    "limit": "Stated value of trip time saved differs from a fee for planning or booking software.",
+    "type": "Stated demand"
+  },
+  "transit": {
+    "key": "transit",
+    "title": "Unlocking digital and social value in public transit: A discrete choice experiment with urban passengers",
+    "year": "2026",
+    "url": "https://doi.org/10.1016/j.jpubtr.2026.100158",
+    "method": "Discrete choice experiment with 366 respondents in Hanoi",
+    "finding": "Safer rides and punctuality ranked above mobile app usability. Infrequent riders and lower-income passengers were more price sensitive.",
+    "limit": "Fare trade-offs bundle transport and software. These estimates do not isolate a separate app fee.",
+    "type": "Stated demand"
+  },
+  "accessibility": {
+    "key": "accessibility",
+    "title": "Willingness to Pay a Tourist Tax to Support Accessible Tourism Development",
+    "year": "2026",
+    "url": "https://www.mdpi.com/2673-5768/7/6/181",
+    "method": "Survey of 452 tourists in the Ukrainian Carpathians",
+    "finding": "Visitors expressed stronger support for a higher tourist tax funding inclusion than for a traditional environmental programme.",
+    "limit": "Earmarked public funding during a humanitarian crisis. No estimate of website audit budgets or individual accessibility fees.",
+    "type": "Stated demand"
+  },
+  "food": {
+    "key": "food",
+    "title": "Do consumers still prefer ‘local’ when losing variety? Evidence from a choice experiment about canteen salads in Germany",
+    "year": "2026",
+    "url": "https://doi.org/10.1186/s40100-026-00484-9",
+    "method": "German canteen salad choice experiment with 906 respondents",
+    "finding": "When informed of seasonal limits, diners rejected the available options more often. There was no clear willingness to trade variety for local origin.",
+    "limit": "Hypothetical canteen side dishes. Delivery, reservations and restaurant memberships require separate tests.",
+    "type": "Stated demand"
+  },
+  "harku": {
+    "key": "harku",
+    "year": "2020",
+    "title": "Lake Harku environmental quality and recreation, table 10",
+    "url": "https://ojs.utlib.ee/index.php/TPEP/article/download/16803/11695/17896#page=14",
+    "method": "Tallinn and Harju County choice experiment with a zero-cost status quo",
+    "finding": "Two models put annual WTP for good water quality at €34.42 and €39.96, versus €20.31 and €17.89 for good fish composition.",
+    "limit": "Historical public value for improving a lake. This cannot set an app fee or a city procurement budget.",
+    "type": "Stated demand"
+  },
+  "tw": {
+    "key": "tw",
+    "year": "2010",
+    "title": "Country of origin labeling for food products in Taiwan",
+    "url": "https://ideas.repec.org/p/dpr/wpaper/0788.html",
+    "method": "Second-price sealed auctions in three Taiwanese cities, 2009",
+    "finding": "Estimated domestic premiums were 83–109% for tea and 55–66% for smoked plums. Tasting shifted bids in different directions.",
+    "limit": "Two foods in an older auction. A shopper may value origin without paying for a comparison tool.",
+    "type": "Transactions & bids"
+  },
+  "agent": {
+    "key": "agent",
+    "year": "2026",
+    "title": "What to Delegate, What to Preserve",
+    "url": "https://arxiv.org/abs/2611.09730",
+    "method": "November preprint, scenarios with 289 US adults experienced with AI",
+    "finding": "Trust and expected savings predicted positive stated WTP. Among positive bids, savings predicted amounts more consistently than trust.",
+    "limit": "Self-reported scenarios. No causal estimate for an approval feature or for corporate customers.",
+    "type": "Stated demand"
+  },
+  "leak": {
+    "key": "leak",
+    "year": "2026",
+    "title": "When Agents Shop for You",
+    "url": "https://arxiv.org/abs/2604.26220",
+    "method": "Preprint, simulated buyer agent negotiating from verbal profiles",
+    "finding": "The seller could infer the simulated buyer’s WTP from dialogue even without an explicit budget.",
+    "limit": "A risk in one simulation. This does not measure demand for a privacy feature.",
+    "type": "Other signals"
+  },
+  "shop": {
+    "key": "shop",
+    "year": "2026",
+    "title": "What matters to today’s consumer, figure 14",
+    "url": "https://www.capgemini.com/wp-content/uploads/2026/01/Final-Web-Version-Report-Consumer-Trends-2026.pdf#page=34",
+    "method": "Industry survey, October 2025, 3,125 weekly chatbot users",
+    "finding": "For automated ordering, 8% chose a monthly fee, 11% a single payment, 22% a bundle and 31% a trial before deciding. Another 28% declined.",
+    "limit": "Stated payment formats for automatic orders. Product advice and payment controls are distinct services.",
+    "type": "Stated demand"
+  },
+  "recommend": {
+    "key": "recommend",
+    "year": "2023",
+    "title": "How Do Product Recommendations Help Consumers Search Products?",
+    "url": "https://site.warrington.ufl.edu/kumar/files/2023/07/How-do-recomemndations-help-consumer-search-products.pdf",
+    "method": "Randomized retail field experiment, working paper copy",
+    "finding": "Recommendations increased purchasing by surfacing lower prices or better matches. Benefits were greater where prices and tastes varied more.",
+    "limit": "Purchase behaviour for the underlying goods. No separate fee for recommendations was tested.",
+    "type": "Other signals"
+  },
+  "choice": {
+    "key": "choice",
+    "year": "2026",
+    "title": "Behavioral design, user choice and smartphone app WTP",
+    "url": "https://doi.org/10.1016/j.euroecorev.2025.105230",
+    "method": "Framed field experiment with alternative smartphone app designs",
+    "finding": "Making behaviour-shaping features understandable and adjustable reduced usage time and increased WTP.",
+    "limit": "The design comparison is the useful result. A specific setting may work differently in another app.",
+    "type": "WTP experiment"
+  },
+  "procure": {
+    "key": "procure",
+    "year": "2021",
+    "title": "Value dimensions, willingness to pay and value capture in B2B relationships",
+    "url": "https://proceedings.emac-online.org/pdfs/A2021-93438.pdf",
+    "method": "EMAC conference abstract, adaptive conjoint with 152 purchasing managers in Brazil",
+    "finding": "Buyers valued reaching normal operational efficiency. Exceeding that benchmark added little premium in this scenario.",
+    "limit": "A service procurement scenario, with limited detail in the abstract. Test the actual buying threshold.",
+    "type": "Stated demand"
+  },
+  "adopt": {
+    "key": "adopt",
+    "year": "2020",
+    "title": "Enterprise Customer Success Study and Outlook, part 2",
+    "url": "https://www2.deloitte.com/content/dam/Deloitte/us/Documents/process-and-operations/us-what-do-customers-value.pdf#page=17",
+    "method": "Deloitte survey of technology customers, figure 9",
+    "finding": "Nearly half indicated willingness to pay for better adoption and optimization services. Preferences varied by service.",
+    "limit": "Buyer intent for enterprise technology services. No local day rate follows.",
+    "type": "Stated demand"
+  },
+  "support": {
+    "key": "support",
+    "year": "2018",
+    "title": "Tidelift professional open source survey",
+    "url": "https://assets-eu-01.kc-usercontent.com/55017e37-262d-017b-afd6-daa9468cbc30/e54a50a3-a11d-4e87-88be-79c01e36e706/Tidelift_survey-report_final-1.pdf#page=11",
+    "method": "Vendor survey of 469 respondents on support guarantees",
+    "finding": "83% indicated willingness to pay for guarantees covering the open source dependencies they already used.",
+    "limit": "Old, vendor-selected sample and a portfolio of guarantees. A single fork may have no paying users.",
+    "type": "Stated demand"
+  },
+  "open": {
+    "key": "open",
+    "year": "2022",
+    "title": "How Much Will You Pay to Use Open Data? Seoul Metropolitan Government",
+    "url": "https://khu.elsevierpure.com/en/publications/how-much-will-you-pay-to-use-open-data-evidence-from-the-seoul-me/",
+    "method": "Stated valuation by users, nonusers and officials in Seoul",
+    "finding": "Conservative monthly estimates were US$0.80 for users and $0.60 for nonusers. The difference was statistically inconclusive.",
+    "limit": "Public data can generate protest zeros. A sponsoring organisation has a different decision.",
+    "type": "Stated demand"
+  },
+  "speed": {
+    "key": "speed",
+    "year": "2020",
+    "title": "Milliseconds Make Millions",
+    "url": "https://web.dev/case-studies/milliseconds-make-millions",
+    "method": "Industry study of mobile sites, multiple simultaneous speed improvements",
+    "finding": "Faster journeys were associated with better conversion and order values across participating sites.",
+    "limit": "Commercial performance evidence. A site-specific test must establish the benefit and the fee separately.",
+    "type": "Other signals"
+  },
+  "translate": {
+    "key": "translate",
+    "year": "2022",
+    "title": "Measuring the Effects of Human and Machine Translation on Website Engagement",
+    "url": "https://aclanthology.org/2022.amta-research.23/",
+    "method": "Two sites, 3.33 million sessions across 190 countries",
+    "finding": "Both forms of translation improved engagement. Visitors rarely changed the language manually.",
+    "limit": "Engagement evidence only. Measure paid conversion or the client's approval separately.",
+    "type": "Other signals"
+  },
+  "give": {
+    "key": "give",
+    "year": "2006",
+    "title": "Does Price Matter in Charitable Giving?",
+    "url": "https://www.nber.org/papers/w12338",
+    "method": "Randomized fundraising mail to more than 50,000 previous donors",
+    "finding": "A match increased giving and revenue per solicitation. Increasing the match above 1 to 1 produced no further detectable lift.",
+    "limit": "Prior donors in one campaign. A gift and a service purchase are different decisions.",
+    "type": "Transactions & bids"
+  },
+  "healthapp": {
+    "key": "healthapp",
+    "year": "2024",
+    "title": "Willingness to pay for health apps and reasons for declining",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11064745/",
+    "method": "Questionnaire with 577 respondents, Hong Kong",
+    "finding": "58.9% expressed positive WTP. Among those willing to pay, median WTP was HK$50. Trust and expectations of free provision were barriers.",
+    "limit": "Conditional median, not a population-wide monthly price. No particular product was sold.",
+    "type": "Stated demand"
+  },
+  "iap": {
+    "key": "iap",
+    "year": "2021",
+    "title": "Why mobile game users decline in-app purchases",
+    "url": "https://doi.org/10.1108/JRIM-02-2021-0053",
+    "method": "Qualitative study of nonpayment in free-to-play games",
+    "finding": "Perceived unfairness, pressure to buy and conflicting expectations about free access discouraged spending.",
+    "limit": "Explains refusal without estimating a price or a conversion rate.",
+    "type": "Other signals"
+  },
+  "story": {
+    "key": "story",
+    "year": "2026",
+    "title": "When AI Evaluates: Emotional Pathways to Willingness to Pay",
+    "url": "https://aisel.aisnet.org/icis2026/user_engage/user_engage/19/",
+    "method": "ICIS paper, 713 participants, two selected advertising storyboards",
+    "finding": "The storyboard chosen by AI evaluators elicited stronger emotions and higher stated WTP. Richer media did not consistently help.",
+    "limit": "Two winning examples from five candidates. The selection effect cannot be generalized to all AI editing.",
+    "type": "WTP experiment"
+  },
+  "bias": {
+    "key": "bias",
+    "year": "2020",
+    "title": "Accurately measuring willingness to pay for consumer goods",
+    "url": "https://doi.org/10.1007/s11747-019-00666-6",
+    "method": "Meta-analysis of hypothetical versus real valuation",
+    "finding": "Hypothetical WTP exceeded real WTP by about 21% on average, with variation across designs and goods.",
+    "limit": "Use a real opt-out and payment decision. Never apply the average as a universal correction.",
+    "type": "Methods"
+  },
+  "synthetic": {
+    "key": "synthetic",
+    "year": "2026",
+    "title": "How price sensitive is AI? Benchmarking LLM-generated willingness to pay",
+    "url": "https://doi.org/10.1057/s41270-026-00542-7",
+    "method": "Four comparisons with financially consequential human bids",
+    "finding": "Synthetic valuations overshot human bids by 86% and 37% for two pleasure-oriented products. Other products showed mixed errors.",
+    "limit": "Four products only. Validate any synthetic price estimate against real purchases.",
+    "type": "Methods"
+  },
+  "delay": {
+    "key": "delay",
+    "year": "2026",
+    "title": "Compensation for delays on low-cost airlines",
+    "url": "https://doi.org/10.1016/j.rtbm.2026.101615",
+    "method": "Contingent valuation of compensation for delays",
+    "finding": "Willingness to accept a remedy varied with bid amounts and passenger and trip characteristics.",
+    "limit": "Compensation demanded is a different measure from the fee a passenger would pay for assistance.",
+    "type": "Other signals"
+  },
+  "hotspot": {
+    "key": "hotspot",
+    "year": "2012",
+    "title": "Cisco US Wi-Fi consumer briefing, figure 7",
+    "url": "https://www.cisco.com/c/dam/en_us/about/ac79/docs/sp/SP_Wi-Fi_Consumer_Briefing-Doc_US.pdf#page=6",
+    "method": "US survey of regular WiFi users",
+    "finding": "Three quarters reported free public access and 19% received it as part of another service.",
+    "limit": "Historical self-reports from an earlier mobile market. Retest both access and discovery fees today.",
+    "type": "Other signals"
+  },
+  "king": {
+    "key": "king",
+    "year": "2016",
+    "title": "Quantity discounts on a virtual good at King Digital Entertainment",
+    "url": "https://doi.org/10.1073/pnas.1510501113",
+    "method": "Field pricing experiment with more than 14 million consumers",
+    "finding": "Discounts of 9% to 70% on larger purchases had little effect on overall revenue.",
+    "limit": "Bulk virtual currency offers in an established game. Test full-game unlocks separately.",
+    "type": "Transactions & bids"
+  },
+  "eggs": {
+    "key": "eggs",
+    "year": "2018",
+    "title": "Estonian egg preferences, Kaalma survey summarized in an impact assessment",
+    "url": "https://teknikengel.ticaret.gov.tr/sites/other/teknikengel/uploads/abbildirimler/456/40b7f562b811b10c4fb92b6c887378e4.pdf#page=5",
+    "method": "Secondary account of a 393-person survey, 2018 field evidence",
+    "finding": "41% preferred free range. The summary describes nearly half as willing to pay extra for welfare but reports 27% on a related purchase question.",
+    "limit": "The two questions are worded ambiguously in translation. Do not combine them or use either as a premium estimate.",
+    "type": "Stated demand"
+  }
+}

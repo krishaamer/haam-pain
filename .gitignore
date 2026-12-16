@@ -1,0 +1,5 @@
+# Local operator outputs are private. Generate them outside the site root.
+HAAM-WTP*.html
+HAAM-Pain-WTP*.html
+wtp-private-*.json
+__pycache__/

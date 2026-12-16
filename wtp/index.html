@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#fffef9">
+  <title>Willingness to pay | HAAM Pain</title>
+  <link rel="stylesheet" href="/wtp/style.css">
+</head>
+<body>
+  <a class="skip" href="#detail">Skip to selected item</a>
+  <header>
+    <a class="brand" href="/"><b>H</b> HAAM PAIN</a>
+    <nav aria-label="Research"><a href="/episodes">Episodes</a><a href="/experiments">Experiments</a><a href="/wtp" aria-current="page">WTP</a></nav>
+  </header>
+  <main>
+    <small id="edition">Research designs / 16 December 2026</small>
+    <h1>Willingness to pay<span>.</span></h1>
+    <p class="lead">What would someone pay to solve one problem? Hold the offer constant, vary the price and count the people who walk away.</p>
+    <div id="modes" role="group" aria-label="View"></div>
+    <div id="research">
+      <div class="bar"><input type="search" id="query" placeholder="Search projects or evidence" aria-label="Search current view"><select aria-label="Filter results" id="filter"></select><span id="count" aria-live="polite"></span></div>
+      <div class="grid">
+        <aside id="list" aria-label="Search results"></aside>
+        <section id="detail" tabindex="-1"><p role="status">Loading pilot designs and references…</p>
+          <noscript>Enable JavaScript or read the <a href="/data/wtp-pilots.json">pilot protocols</a> and <a href="/data/wtp-sources.json">source catalogue</a>.</noscript>
+        </section>
+      </div>
+    </div>
+    <article id="method" hidden>
+      <h2>One offer, two prices</h2>
+      <p>These are exploratory designs. All amounts, samples and decision thresholds are hypotheses chosen for a first round. No buyer results are included. A small sample can help decide whether to test again. It cannot identify an optimal price.</p>
+      <h3>Before an invitation</h3>
+      <p>Prepare the example and deliverable, confirm rights and capacity, and settle tax, refund and payment terms. Use one market, channel and eligibility rule per run. Exclude active contracts, tenders and previously quoted buyers. Obtain consent to the pilot and explain that prices vary across participants. Use one price per independent person or organisation. Avoid targeted pricing based on personal traits.</p>
+      <h3>Run the test</h3>
+      <p>Qualify the buyer before revealing the next random price. Show that quote once with the same terms and a free choice to pass. Record every issued offer, even a refusal. A quote unshown to the buyer is a protocol deviation, never a reason to cherry-pick another price. Keep any lookup table separate from the log.</p>
+      <h3>Close and decide</h3>
+      <p>Count full, retained payments received by the stated deadline after each offer. Keep late payments and refunds out of conversions. At the deadline mark nonresponses unpaid. A signature, click or survey answer does not count. Review reversals before interpreting the result. Enter direct costs including delivery time for each offer. Compare retained receipts less costs per offer, including failures.</p>
+      <p>Apply the pooled stop or advance rule only after the full sample and every follow-up. If the window closes short, record inconclusive. Before scaling, check positive margins, repeatability and delivery constraints. Changing the offer, price or channel starts a new test.</p>
+      <h3>Evidence and scope</h3>
+      <p>The 16 December 2026 snapshot covers 204 non-forks and 247 forks. Public mappings identify public repositories. Other matches are grouped by area and reference set. The private edition restores the original names locally. A fork or historical version does not imply a separate business.</p>
+      <p>Sources span studies, preprints, reports and company disclosures. Read the method and limitations. A bid for water quality, admission or a product attribute cannot determine a fee for software. A study may support multiple designs and remains one piece of evidence.</p>
+      <p id="kitHelp">To run privately, generate an offline kit from the repository. No buyer input is collected on this page.</p>
+    </article>
+    <footer>HAAM Pain / Field research &nbsp; · &nbsp; <a href="https://github.com/krishaamer/haam-pain/blob/main/notes/wtp.md">Research protocol</a></footer>
+  </main>
+  <script src="/wtp/model.js"></script>
+  <script src="/wtp/app.js"></script>
+</body>
+</html>

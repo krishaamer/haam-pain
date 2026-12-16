@@ -14,6 +14,7 @@ Broad scores answer **where should we look?** Pain episodes answer **who exactly
 
 ## Main surfaces
 
+- [Willingness to pay](https://pain.haam.co/wtp) · 12 proposed price tests, 72 sources and a private offline offer log. See the [field protocol](notes/wtp.md).
 - `/timeline` - dated personal notes and project milestones tracing the thinking behind HAAM Pain
 - `/markets` - countries and researched cities
 - `/compare` - city comparisons
