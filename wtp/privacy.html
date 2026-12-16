@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer"><title>Privacy requests | Choice study</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0e0d19;color:#f5f4ff;font:1rem/1.48 system-ui}main{max-width:42rem;margin:auto;padding:clamp(16px,4vw,36px)}small{color:#63f5d1;letter-spacing:.08em;font-weight:650}h1{font-size:clamp(1.6rem,5vw,2.4rem);line-height:1.13;margin:.5em 0}p{margin:.8em 0}button{background:#242036;color:inherit;border:1px solid #9487c5;padding:.75em 1em;text-align:left;border-radius:10px;font:inherit;cursor:pointer;min-height:44px}button:hover{background:#403562}button:first-child{background:#63f5d1;color:#05050a}button:focus-visible{outline:3px solid #eaff78;outline-offset:3px}#actions{display:grid;gap:12px}#offer{border-left:3px solid #a68aff;padding-left:1em;font-weight:600}footer{margin-top:1.3rem;color:#c3bdd5;font-size:.88rem}h1:focus{outline:none}
+</style>
+<main><small>PRIVACY REQUESTS / SIMULATION</small><h1 tabindex="-1" id="heading">Would you take this offer?</h1>
+<p id="story">Organize your own data access requests with an AI drafting tool and a reminder calendar. You review and send every request yourself. The price covers optional software only.</p><p id="offer">For adults. One hypothetical choice, about a minute. You can leave at any time. No purchase or sign-up.</p>
+<div id="actions"><button id="begin">I’m 18 or older. Show my offer</button></div>
+<footer>Answers stay in this tab unless you download them. Reload to clear. Please use only your first draw for a study.</footer><p><a style="color:#63f5d1" href="/wtp/studies">← All seven studies</a></p><noscript>Enable JavaScript to draw an offer.</noscript></main>
+<script>
+const arms=["€5 per prepared request.","€30 for up to 12 requests in one year."],prices=[null]
+const get=id=>document.getElementById(id)
+const draw=()=>crypto.getRandomValues(new Uint8Array(1))[0]%2
+function show(title,description,buttons){
+ get('heading').textContent=title
+ get('offer').textContent=description
+ get('actions').replaceChildren()
+ for(const [label,action] of buttons){
+  const button=document.createElement('button')
+  button.textContent=label
+  button.onclick=action
+  get('actions').append(button)
+ }
+ get('heading').focus()
+}
+get('begin').onclick=()=>{
+ const arm=draw(),price=prices.length===1?null:prices[draw()]
+ const offer=arms[arm]+(price?' Assume it catches every explicit limit, never pauses a safe message and acts once. Fee €'+price+' even if nothing is flagged.':'')
+ const record={version:'2026-12-17.1',project:'haam-gdpr',arm:arm?'B':'A',feeEUR:price,offer,measure:'hypothetical'}
+ function finish(choice){
+  record.choice=choice
+  get('story').textContent='Your choice: '+choice+'. '+offer
+  show('What changed?',"The other possible offer was: "+arms[1-arm]+" The annual plan costs less after six requests. This compares bundles. It cannot establish a maximum price.",[
+  ['Download my answer (JSON)',()=>{
+    const link=document.createElement('a')
+    link.href=URL.createObjectURL(new Blob([JSON.stringify(record)],{type:'application/json'}))
+    link.download=record.project+'-choice.json'
+    link.click()
+    setTimeout(()=>URL.revokeObjectURL(link.href),1000)
+  }],['Clear and replay',()=>location.reload()]])
+ }
+ show('Would you pay?',offer,[["Take this offer",()=>finish('accept')],["Decline",()=>finish('decline')],['Skip this question',()=>finish('skip')]])
+}
+</script></html>
