@@ -6,6 +6,8 @@ These pilots turn a specific problem into a price decision. All twelve are **pla
 
 The pilots are separate from the scored episode queue. That preserves the distinction between an opportunity inferred from a related market and a measured result for our own offer.
 
+[AI pricing studies](ai-wtp.md) added three references on 17 December, bringing the catalogue to 75. These separate package screens never enter the paid log.
+
 ## Round one
 
 A and B refer to the full price of one unit. Each buyer sees one price and can decline. Days are the enrollment window plus the individual follow-up window from the date of each offer. Stop and advance are counts of retained payments across both arms at a complete sample.

@@ -6,8 +6,8 @@ const map = require('../data/wtp-map.json')
 const {start, issue, review} = require('../wtp/model.js')
 const date = '2026-12-16', end='2027-06-30'
 
-test('all matches resolve to the 72 references and grouped rows carry no identifiers',()=>{
-  assert.equal(Object.keys(sources).length,72)
+test('all matches resolve to the 75 references and grouped rows carry no identifiers',()=>{
+  assert.equal(Object.keys(sources).length,75)
   assert.equal(map.public.length,281)
   assert.equal(new Set(map.public.map(r=>r.name)).size,281)
   assert.equal(map.other.reduce((a,r)=>a+r.count,0),170)
@@ -24,7 +24,7 @@ test('all matches resolve to the 72 references and grouped rows carry no identif
       used.add(key)
     }
   }
-  assert.equal(used.size,72)
+  assert.equal(used.size,75)
 })
 
 test('12 prospective designs use a fixed offer and complete decision rules',()=>{
