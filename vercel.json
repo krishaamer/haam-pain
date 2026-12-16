@@ -28,6 +28,11 @@
     {"source":"/canada/toronto/neighbourhoods/:slug","destination":"/neighbourhood"}
   ],
   "headers": [
-    {"source":"/(.*)","headers":[{"key":"X-Content-Type-Options","value":"nosniff"},{"key":"Referrer-Policy","value":"strict-origin-when-cross-origin"}]}
+    {"source":"/(.*)","headers":[{"key":"X-Content-Type-Options","value":"nosniff"},{"key":"Referrer-Policy","value":"strict-origin-when-cross-origin"}]},
+    { "source": "/visit-frame", "headers": [
+      { "key": "Content-Security-Policy", "value": "default-src 'none'; script-src https://pain.haam.co/assets/visit.js https://www.googletagmanager.com/gtag/js; connect-src https://*.google-analytics.com https://analytics.google.com; img-src https://*.google-analytics.com; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'self'" },
+      { "key": "Referrer-Policy", "value": "no-referrer" },
+      { "key": "X-Robots-Tag", "value": "noindex, nofollow" }
+    ] }
   ]
 }
