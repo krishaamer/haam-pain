@@ -525,7 +525,7 @@
     "title": "When Agents Shop for You",
     "url": "https://arxiv.org/abs/2604.26220",
     "method": "Preprint, simulated buyer agent negotiating from verbal profiles",
-    "finding": "The seller could infer the simulated buyer’s WTP from dialogue even without an explicit budget.",
+    "finding": "The seller could infer the simulated buyer’s WTP from dialogue even without an explicit budget. In that setup inferred values followed the assigned budget nearly one-for-one.",
     "limit": "A risk in one simulation. This does not measure demand for a privacy feature.",
     "type": "Other signals"
   },
@@ -535,7 +535,7 @@
     "title": "What matters to today’s consumer, figure 14",
     "url": "https://www.capgemini.com/wp-content/uploads/2026/01/Final-Web-Version-Report-Consumer-Trends-2026.pdf#page=34",
     "method": "Industry survey, October 2025, 3,125 weekly chatbot users",
-    "finding": "For automated ordering, 8% chose a monthly fee, 11% a single payment, 22% a bundle and 31% a trial before deciding. Another 28% declined.",
+    "finding": "For automated ordering, 8% chose a monthly fee, 11% a single payment, 22% a bundle and 31% a trial before deciding. Another 28% declined. Separately, 76% wanted rules for agent action. This is a control preference, outside the fee distribution.",
     "limit": "Stated payment formats for automatic orders. Product advice and payment controls are distinct services.",
     "type": "Stated demand"
   },
@@ -675,7 +675,7 @@
     "title": "How price sensitive is AI? Benchmarking LLM-generated willingness to pay",
     "url": "https://doi.org/10.1057/s41270-026-00542-7",
     "method": "Four comparisons with financially consequential human bids",
-    "finding": "Synthetic valuations overshot human bids by 86% and 37% for two pleasure-oriented products. Other products showed mixed errors.",
+    "finding": "Synthetic valuations overshot human bids by 86% and 37% for two pleasure-oriented products. Other products showed mixed errors. All four distributions differed significantly.",
     "limit": "Four products only. Validate any synthetic price estimate against real purchases.",
     "type": "Methods"
   },
@@ -717,6 +717,36 @@
     "method": "Secondary account of a 393-person survey, 2018 field evidence",
     "finding": "41% preferred free range. The summary describes nearly half as willing to pay extra for welfare but reports 27% on a related purchase question.",
     "limit": "The two questions are worded ambiguously in translation. Do not combine them or use either as a premium estimate.",
+    "type": "Stated demand"
+  },
+  "retention": {
+    "key": "retention",
+    "title": "State of Subscription Apps 2026",
+    "year": "2026",
+    "url": "https://www.revenuecat.com/state-of-subscription-apps",
+    "method": "RevenueCat subscription app benchmarks, median AI vs other apps",
+    "finding": "Trial conversion 8.5% vs 5.6%. Year-one revenue per payer US$30.16 vs $21.37. At 12 months monthly plans retained 6.1% vs 9.5% and annual plans 21.1% vs 30.7%. Refunds 4.2% vs 3.5%.",
+    "limit": "Observational app mix. No randomized AI effect or individual reservation price.",
+    "type": "Transactions & bids"
+  },
+  "renewal": {
+    "key": "renewal",
+    "title": "Which AI apps retain subscribers?",
+    "year": "2026",
+    "url": "https://www.revenuecat.com/blog/growth/ai-app-retention-study",
+    "method": "RevenueCat, August 2026, over 3,500 AI apps grouped by retention",
+    "finding": "First monthly renewal reached 57.9% in the high-retention group vs 30.2% in the low group.",
+    "limit": "Groups selected on retention itself. Related to the annual report, count as one evidence family.",
+    "type": "Transactions & bids"
+  },
+  "prism": {
+    "key": "prism",
+    "title": "PRISM-X: Experiments on Personalised Fine-Tuning with Human and Simulated Users",
+    "year": "2026",
+    "url": "https://arxiv.org/abs/2605.13307",
+    "method": "Preprint, SI 5.5, 8,460 repeated weekly valuations on a US$0 to $10 scale",
+    "finding": "Mean $2.96, median $2.50, 18.2% zero bids. Personal preference fine-tuning had the highest mean.",
+    "limit": "Subscriptions were not delivered. Valuations are repeated observations, not purchases or independent people.",
     "type": "Stated demand"
   }
 }
