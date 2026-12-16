@@ -1,0 +1,6 @@
+#visit-choice { padding: .8rem 1rem; font: 14px/1.5 system-ui,sans-serif; text-align: left; color: inherit; }
+#visit-choice summary { display: list-item; text-decoration: underline; cursor: pointer; }
+#visit-choice p { margin: .6rem 0; max-width: 62ch; font: inherit; color: inherit; }
+#visit-choice button { font: inherit; background: transparent; padding: .55rem .9rem; color: inherit; border: 1px solid currentColor; cursor: pointer; }
+#visit-choice button[aria-pressed="true"] { font-weight: bold; border-width: 2px; }
+#visit-choice :focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
