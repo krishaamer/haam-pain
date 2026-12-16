@@ -1,6 +1,6 @@
 # Would you pay an AI to check another AI?
 
-17 December 2026 · Study plan, no participants or payment results. [Search evidence](https://pain.haam.co/wtp) or inspect the [source records](../data/wtp-sources.json).
+[Public study directory](https://pain.haam.co/wtp/studies) · 17 December 2026 · Study plan, no participants or payment results. [Search evidence](https://pain.haam.co/wtp) or inspect the [source records](../data/wtp-sources.json).
 
 ## Five different decisions
 
@@ -58,4 +58,4 @@ Separate from the 12 fixed-offer price tests. Amounts below are proposed stimuli
 
 Run each package screen independently for up to 40 eligible starts or 28 days. Keep first exposure only. Report accepts, declines, skips and exits by arm. Apply the local feasibility rules before considering paid tests. A bundled offer changes several attributes together. Do not pool projects, convert weekly bids into subscription forecasts or use synthetic buyers as sales.
 
-For the separate Proxy Society study see [paper and protocol](https://github.com/krishaamer/proxy-society/tree/main/research/agent-check). The proposed primary contrast is the change in acceptance from labeling an equivalent check as AI, averaged equally across prices. The paid AI share alone cannot isolate that effect.
+For the separate Proxy Society study see [paper and protocol](https://www.proxysociety.org/research/agent-check). The proposed primary contrast is the change in acceptance from labeling an equivalent check as AI, averaged equally across prices. The paid AI share alone cannot isolate that effect.
