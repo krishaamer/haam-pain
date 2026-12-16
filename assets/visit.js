@@ -2,7 +2,7 @@
   "use strict";
   const home = "https://pain.haam.co/";
   const origin = new URL(home).origin;
-  const key = "haam-project-analytics-consent";
+  const key = "haam-project-analytics-consent-v2";
   const denied = navigator.doNotTrack === "1" || navigator.globalPrivacyControl === true;
   if (denied || location.origin !== origin) return;
 
@@ -55,6 +55,7 @@
       frame = null;
     }
     if (!active || frame || counted) return;
+    countPublicView();
     const isolated = document.createElement("iframe");
     isolated.hidden = true;
     isolated.title = "Optional homepage analytics";
@@ -85,3 +86,44 @@
   for (const event of ["storage", "popstate", "hashchange", "pageshow"]) window.addEventListener(event, refresh);
   refresh();
 })();
+
+// One opted-in production pageview. Keep automatic SPA, form and referrer
+// tracking out of the parent document and recheck consent after loading.
+function countPublicView() {
+  const page = location.href;
+  function eligibleForView() {
+    try {
+      return window.top === window && location.protocol === "https:" &&
+        ["pain.haam.co"].includes(location.host) &&
+        location.href === page && page === location.origin + location.pathname &&
+        navigator.doNotTrack !== "1" &&
+        !("globalPrivacyControl" in navigator && navigator.globalPrivacyControl) &&
+        (localStorage.getItem("haam-project-analytics-consent-v2") === "granted");
+    } catch { return false; }
+  }
+  if (!eligibleForView() || document.getElementById("public-view-counter")) return;
+  const frame = document.createElement("iframe");
+  frame.id = "public-view-counter";
+  frame.title = "Optional Vercel pageview";
+  frame.hidden = true;
+  frame.referrerPolicy = "no-referrer";
+  document.body.append(frame);
+  const doc = frame.contentDocument;
+  if (!doc || !frame.contentWindow) return;
+  const script = doc.createElement("script");
+  script.src = location.origin + "/_vercel/insights/script.js";
+  script.referrerPolicy = "no-referrer";
+  script.dataset.endpoint = location.origin + "/_vercel/insights";
+  script.dataset.disableAutoTrack = "1";
+  let sent = false;
+  Object.assign(frame.contentWindow, { vaq: [
+    ["beforeSend", (event) => {
+      if (sent || event.type !== "pageview" || !eligibleForView()) return null;
+      sent = true;
+      return { type: "pageview", url: page };
+    }],
+    ["pageview", {}],
+  ] });
+  script.onerror = () => frame.remove();
+  doc.head.append(script);
+}
