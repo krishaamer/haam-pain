@@ -1,9 +1,21 @@
+// @haam/analytics 1.0.0 · vendored from haam-microsite/packages/analytics.
+// An opt-out only. This cookie never confers access or grants consent.
+function haamInternalTraffic() {
+  if (typeof document === "undefined") return false;
+  try {
+    const flags = (document.cookie || "").split(/;\s*/);
+    if (flags.includes("__Secure-haam_internal=agent")) return true;
+    return flags.includes("__Secure-haam_internal=owner") &&
+      !flags.includes("__Secure-haam_test=1");
+  } catch { return true; }
+}
+
 (() => {
   "use strict";
   const home = "https://pain.haam.co/";
   const origin = new URL(home).origin;
   const key = "haam-project-analytics-consent-v2";
-  const denied = navigator.doNotTrack === "1" || navigator.globalPrivacyControl === true;
+  const denied = (window.parent === window && haamInternalTraffic()) || navigator.doNotTrack === "1" || navigator.globalPrivacyControl === true;
   if (denied || location.origin !== origin) return;
 
   // This opaque-origin frame has no access to the page, its fields or storage.
@@ -92,6 +104,7 @@
 function countPublicView() {
   const page = location.href;
   function eligibleForView() {
+    if (haamInternalTraffic()) return false;
     try {
       return window.top === window && location.protocol === "https:" &&
         ["pain.haam.co"].includes(location.host) &&
